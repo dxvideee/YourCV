@@ -1,0 +1,239 @@
+Intestazione ¦ Header ¦ Encabezado ¦ En-tête ¦ Kopfzeile
+Contatti ¦ Contact ¦ Contacto ¦ Coordonnées ¦ Kontakt
+Profilo ¦ Profile ¦ Perfil ¦ Profil ¦ Profil
+Esperienze lavorative ¦ Work Experience ¦ Experiencia laboral ¦ Expérience professionnelle ¦ Berufserfahrung
+Formazione ¦ Education ¦ Formación ¦ Formation ¦ Ausbildung
+Competenze ¦ Skills ¦ Competencias ¦ Compétences ¦ Kenntnisse
+Lingue ¦ Languages ¦ Idiomas ¦ Langues ¦ Sprachen
+Certificazioni ¦ Certifications ¦ Certificaciones ¦ Certifications ¦ Zertifikate
+Progetti ¦ Projects ¦ Proyectos ¦ Projets ¦ Projekte
+Corsi ¦ Courses ¦ Cursos ¦ Cours ¦ Kurse
+Volontariato ¦ Volunteering ¦ Voluntariado ¦ Bénévolat ¦ Ehrenamt
+Premi ¦ Awards ¦ Premios ¦ Distinctions ¦ Auszeichnungen
+Pubblicazioni ¦ Publications ¦ Publicaciones ¦ Publications ¦ Veröffentlichungen
+Interessi ¦ Interests ¦ Intereses ¦ Centres d'intérêt ¦ Interessen
+Referenze ¦ References ¦ Referencias ¦ Références ¦ Referenzen
+Consenso al trattamento dei dati ¦ Data Processing Consent ¦ Consentimiento de tratamiento de datos ¦ Consentement au traitement des données ¦ Einwilligung zur Datenverarbeitung
+Sezione ¦ Section ¦ Sección ¦ Section ¦ Abschnitt
+Voce ¦ Entry ¦ Entrada ¦ Entrée ¦ Eintrag
+Esperienza ¦ Experience ¦ Experiencia ¦ Expérience ¦ Erfahrung
+Gruppo ¦ Group ¦ Grupo ¦ Groupe ¦ Gruppe
+Lingua ¦ Language ¦ Idioma ¦ Langue ¦ Sprache
+Certificazione ¦ Certification ¦ Certificación ¦ Certification ¦ Zertifikat
+Progetto ¦ Project ¦ Proyecto ¦ Projet ¦ Projekt
+Corso ¦ Course ¦ Curso ¦ Cours ¦ Kurs
+Premio ¦ Award ¦ Premio ¦ Distinction ¦ Auszeichnung
+Pubblicazione ¦ Publication ¦ Publicación ¦ Publication ¦ Veröffentlichung
+Interesse ¦ Interest ¦ Interés ¦ Centre d'intérêt ¦ Interesse
+Referenza ¦ Reference ¦ Referencia ¦ Référence ¦ Referenz
+in corso ¦ present ¦ actualidad ¦ aujourd'hui ¦ heute
+In corso ¦ Ongoing ¦ En curso ¦ En cours ¦ Laufend
+ore ¦ hours ¦ horas ¦ heures ¦ Stunden
+scade ¦ expires ¦ caduca ¦ expire ¦ gültig bis
+Telefono ¦ Phone ¦ Teléfono ¦ Téléphone ¦ Telefon
+Sito ¦ Website ¦ Sitio web ¦ Site web ¦ Website
+Data di nascita ¦ Date of Birth ¦ Fecha de nacimiento ¦ Date de naissance ¦ Geburtsdatum
+Nazionalità ¦ Nationality ¦ Nacionalidad ¦ Nationalité ¦ Staatsangehörigkeit
+Patente ¦ Driving Licence ¦ Carné de conducir ¦ Permis ¦ Führerschein
+Disponibile a trasferte ¦ Willing to Travel ¦ Disponibilidad para viajar ¦ Mobilité géographique ¦ Reisebereitschaft
+Voto ¦ Grade ¦ Nota ¦ Mention ¦ Note
+Tesi ¦ Thesis ¦ Tesis ¦ Mémoire ¦ Abschlussarbeit
+Indirizzo di studio ¦ Field of Study ¦ Especialidad ¦ Spécialité ¦ Fachrichtung
+Tecnologie ¦ Technologies ¦ Tecnologías ¦ Technologies ¦ Technologien
+Madrelingua ¦ Native ¦ Nativo ¦ Langue maternelle ¦ Muttersprache
+Codice ¦ Code ¦ Código ¦ Code ¦ Code
+Tirocinio ¦ Internship ¦ Prácticas ¦ Stage ¦ Praktikum
+Part-time ¦ Part-time ¦ Media jornada ¦ Temps partiel ¦ Teilzeit
+Tempo pieno ¦ Full-time ¦ Jornada completa ¦ Temps plein ¦ Vollzeit
+Freelance ¦ Freelance ¦ Autónomo ¦ Indépendant ¦ Freiberuflich
+Nome|persona ¦ First Name ¦ Nombre ¦ Prénom ¦ Vorname
+Nome ¦ Name ¦ Nombre ¦ Nom ¦ Name
+Cognome ¦ Last Name ¦ Apellidos ¦ Nom ¦ Nachname
+Titolo professionale ¦ Job Title ¦ Puesto ¦ Intitulé de poste ¦ Berufsbezeichnung
+Sottotitolo ¦ Subtitle ¦ Subtítulo ¦ Sous-titre ¦ Untertitel
+Via ¦ Street ¦ Calle ¦ Rue ¦ Straße
+CAP ¦ Postal Code ¦ Código postal ¦ Code postal ¦ PLZ
+Città ¦ City ¦ Ciudad ¦ Ville ¦ Stadt
+Provincia ¦ State/Province ¦ Provincia ¦ Région ¦ Bundesland
+Mostra solo la città ¦ Show City Only ¦ Mostrar solo la ciudad ¦ Afficher seulement la ville ¦ Nur Stadt anzeigen
+Altri link ¦ Other Links ¦ Otros enlaces ¦ Autres liens ¦ Weitere Links
+Etichetta ¦ Label ¦ Etiqueta ¦ Libellé ¦ Bezeichnung
+Link ¦ Link ¦ Enlace ¦ Lien ¦ Link
+Ruolo ¦ Role ¦ Puesto ¦ Poste ¦ Position
+Ruolo e azienda ¦ Role and Company ¦ Puesto y empresa ¦ Poste et entreprise ¦ Position und Unternehmen
+Datore di lavoro ¦ Employer ¦ Empresa ¦ Employeur ¦ Arbeitgeber
+Sede ¦ Location ¦ Ubicación ¦ Lieu ¦ Ort
+Tipo ¦ Type ¦ Tipo ¦ Type ¦ Art
+Inizio ¦ Start ¦ Inicio ¦ Début ¦ Beginn
+Fine ¦ End ¦ Fin ¦ Fin ¦ Ende
+Data ¦ Date ¦ Fecha ¦ Date ¦ Datum
+Date ¦ Dates ¦ Fechas ¦ Dates ¦ Daten
+Descrizione ¦ Description ¦ Descripción ¦ Description ¦ Beschreibung
+Punti ¦ Bullet Points ¦ Viñetas ¦ Puces ¦ Aufzählungspunkte
+Titolo di studio ¦ Degree ¦ Titulación ¦ Diplôme ¦ Abschluss
+Istituto ¦ Institution ¦ Centro ¦ Établissement ¦ Einrichtung
+Tesi o progetto ¦ Thesis or Project ¦ Tesis o proyecto ¦ Mémoire ou projet ¦ Abschlussarbeit oder Projekt
+Livello ¦ Level ¦ Nivel ¦ Niveau ¦ Niveau
+Ente ¦ Issuer ¦ Entidad ¦ Organisme ¦ Aussteller
+Scadenza ¦ Expiry ¦ Caducidad ¦ Expiration ¦ Ablauf
+Codice o indirizzo di verifica ¦ Credential ID or URL ¦ Código o enlace de verificación ¦ Code ou lien de vérification ¦ Nachweis-ID oder -Link
+Durata in ore ¦ Duration in Hours ¦ Duración en horas ¦ Durée en heures ¦ Dauer in Stunden
+Sì ¦ Yes ¦ Sí ¦ Oui ¦ Ja
+No ¦ No ¦ No ¦ Non ¦ Nein
+Classico ¦ Classic ¦ Clásico ¦ Classique ¦ Klassisch
+Minimal ¦ Minimal ¦ Minimal ¦ Minimal ¦ Minimal
+Moderno ¦ Modern ¦ Moderno ¦ Moderne ¦ Modern
+Elegante ¦ Elegant ¦ Elegante ¦ Élégant ¦ Elegant
+Fascia ¦ Band ¦ Franja ¦ Bandeau ¦ Band
+Ardesia ¦ Slate ¦ Pizarra ¦ Ardoise ¦ Schiefer
+Tecnico ¦ Technical ¦ Técnico ¦ Technique ¦ Technisch
+Pennello ¦ Brush ¦ Pincel ¦ Pinceau ¦ Pinsel
+Una colonna, serif sobria: la più sicura per gli ATS. ¦ One column, understated serif: the safest choice for ATS. ¦ Una columna, serif sobria: la más segura para los ATS. ¦ Une colonne, serif sobre : le plus sûr pour les ATS. ¦ Einspaltig, schlichte Serifenschrift: am sichersten für ATS.
+Una colonna essenziale, tanto spazio bianco, nessuna decorazione: la scelta più sicura per gli ATS. ¦ One essential column, plenty of white space, no decoration: the safest choice for ATS. ¦ Una columna esencial, mucho espacio en blanco, sin adornos: la opción más segura para los ATS. ¦ Une colonne épurée, beaucoup de blanc, aucune décoration : le choix le plus sûr pour les ATS. ¦ Eine schlichte Spalte, viel Weißraum, keine Verzierungen: die sicherste Wahl für ATS.
+Barra laterale per contatti, lingue e competenze; il contenuto principale resta prima nell'ordine di lettura. ¦ Sidebar for contact details, languages and skills; the main content still comes first in reading order. ¦ Barra lateral para contacto, idiomas y competencias; el contenido principal sigue primero en el orden de lectura. ¦ Barre latérale pour coordonnées, langues et compétences ; le contenu principal reste premier dans l'ordre de lecture. ¦ Seitenleiste für Kontakt, Sprachen und Kenntnisse; der Hauptinhalt bleibt in der Lesereihenfolge vorn.
+Serif classico con intestazione centrata e titoli in maiuscoletto: adatto a profili umanistici, legali e amministrativi. ¦ Classic serif with a centered header and small-caps headings: suited to humanities, legal and administrative profiles. ¦ Serif clásica con encabezado centrado y títulos en versalitas: ideal para perfiles de humanidades, jurídicos y administrativos. ¦ Serif classique, en-tête centré et titres en petites capitales : idéal pour les profils littéraires, juridiques et administratifs. ¦ Klassische Serifenschrift mit zentrierter Kopfzeile und Kapitälchen: passend für geisteswissenschaftliche, juristische und Verwaltungsprofile.
+Intestazione su una fascia di colore a tutta larghezza, testo su una colonna: deciso ma ordinato. ¦ Header on a full-width color band, text in one column: bold but tidy. ¦ Encabezado sobre una franja de color a todo el ancho, texto en una columna: decidido pero ordenado. ¦ En-tête sur un bandeau de couleur pleine largeur, texte sur une colonne : affirmé mais ordonné. ¦ Kopfzeile auf einem farbigen Band über die ganze Breite, Text einspaltig: markant, aber aufgeräumt.
+Barra laterale scura per contatti e competenze, contenuto principale chiaro e leggibile. ¦ Dark sidebar for contact details and skills, light and readable main content. ¦ Barra lateral oscura para contacto y competencias, contenido principal claro y legible. ¦ Barre latérale sombre pour coordonnées et compétences, contenu principal clair et lisible. ¦ Dunkle Seitenleiste für Kontakt und Kenntnisse, heller, gut lesbarer Hauptinhalt.
+Compatto, adatto a profili informatici: competenze e progetti in evidenza, molto contenuto per pagina. ¦ Compact, suited to IT profiles: skills and projects up front, lots of content per page. ¦ Compacto, ideal para perfiles informáticos: competencias y proyectos destacados, mucho contenido por página. ¦ Compact, adapté aux profils informatiques : compétences et projets en avant, beaucoup de contenu par page. ¦ Kompakt, passend für IT-Profile: Kenntnisse und Projekte im Vordergrund, viel Inhalt pro Seite.
+Due colonne espressive: nome grande, foto ovale, titoli con pennellata. ¦ Two expressive columns: large name, oval photo, brushstroke headings. ¦ Dos columnas expresivas: nombre grande, foto ovalada, títulos con pincelada. ¦ Deux colonnes expressives : grand nom, photo ovale, titres au coup de pinceau. ¦ Zwei ausdrucksstarke Spalten: großer Name, ovales Foto, Überschriften mit Pinselstrich.
+Disposizione ¦ Arrangement ¦ Disposición ¦ Disposition ¦ Anordnung
+Una colonna ¦ One Column ¦ Una columna ¦ Une colonne ¦ Einspaltig
+Due colonne ¦ Two Columns ¦ Dos columnas ¦ Deux colonnes ¦ Zweispaltig
+Barra laterale ¦ Sidebar ¦ Barra lateral ¦ Barre latérale ¦ Seitenleiste
+Lato della barra ¦ Sidebar Side ¦ Lado de la barra ¦ Côté de la barre ¦ Seite der Leiste
+Sinistra ¦ Left ¦ Izquierda ¦ Gauche ¦ Links
+Destra ¦ Right ¦ Derecha ¦ Droite ¦ Rechts
+Caratteri ¦ Fonts ¦ Tipografía ¦ Polices ¦ Schriften
+Serif e Inter ¦ Serif and Inter ¦ Serif e Inter ¦ Serif et Inter ¦ Serif und Inter
+Playfair e DM Sans ¦ Playfair and DM Sans ¦ Playfair y DM Sans ¦ Playfair et DM Sans ¦ Playfair und DM Sans
+Corpo del testo ¦ Text Size ¦ Tamaño del texto ¦ Taille du texte ¦ Schriftgröße
+Densità ¦ Density ¦ Densidad ¦ Densité ¦ Dichte
+Compatta ¦ Compact ¦ Compacta ¦ Compacte ¦ Kompakt
+Normale ¦ Normal ¦ Normal ¦ Normale ¦ Normal
+Ariosa ¦ Airy ¦ Espaciosa ¦ Aérée ¦ Luftig
+Margini ¦ Margins ¦ Márgenes ¦ Marges ¦ Ränder
+Accento ¦ Accent ¦ Acento ¦ Accent ¦ Akzent
+Sfondo ¦ Background ¦ Fondo ¦ Arrière-plan ¦ Hintergrund
+Titoli di sezione ¦ Section Headings ¦ Títulos de sección ¦ Titres de section ¦ Abschnittsüberschriften
+Maiuscolo ¦ Uppercase ¦ Mayúsculas ¦ Majuscules ¦ Großbuchstaben
+Maiuscoletto ¦ Small Caps ¦ Versalitas ¦ Petites capitales ¦ Kapitälchen
+Decorazione dei titoli ¦ Heading Decoration ¦ Decoración de títulos ¦ Décoration des titres ¦ Überschriftenschmuck
+Nessuna ¦ None ¦ Ninguna ¦ Aucune ¦ Keine
+Filetto ¦ Rule ¦ Filete ¦ Filet ¦ Linie
+Barra ¦ Bar ¦ Barra ¦ Barre ¦ Balken
+Sotto ¦ Below ¦ Debajo ¦ Dessous ¦ Darunter
+Formato delle date ¦ Date Format ¦ Formato de fecha ¦ Format des dates ¦ Datumsformat
+Marzo 2025 ¦ March 2025 ¦ Marzo 2025 ¦ Mars 2025 ¦ März 2025
+Punti elenco ¦ Bullets ¦ Viñetas ¦ Puces ¦ Aufzählungszeichen
+Pallino ¦ Dot ¦ Punto ¦ Point ¦ Punkt
+Trattino ¦ Dash ¦ Guion ¦ Tiret ¦ Strich
+Quadrato ¦ Square ¦ Cuadrado ¦ Carré ¦ Quadrat
+Cerchio ¦ Circle ¦ Círculo ¦ Cercle ¦ Kreis
+Ovale ¦ Oval ¦ Óvalo ¦ Ovale ¦ Oval
+Dimensione della foto ¦ Photo Size ¦ Tamaño de la foto ¦ Taille de la photo ¦ Fotogröße
+Icone dei contatti ¦ Contact Icons ¦ Iconos de contacto ¦ Icônes des coordonnées ¦ Kontaktsymbole
+Italia ¦ Italy ¦ Italia ¦ Italie ¦ Italien
+Europa (Europass) ¦ Europe (Europass) ¦ Europa (Europass) ¦ Europe (Europass) ¦ Europa (Europass)
+Stati Uniti ¦ United States ¦ Estados Unidos ¦ États-Unis ¦ Vereinigte Staaten
+Canada ¦ Canada ¦ Canadá ¦ Canada ¦ Kanada
+Regno Unito ¦ United Kingdom ¦ Reino Unido ¦ Royaume-Uni ¦ Vereinigtes Königreich
+Irlanda ¦ Ireland ¦ Irlanda ¦ Irlande ¦ Irland
+Germania ¦ Germany ¦ Alemania ¦ Allemagne ¦ Deutschland
+Francia ¦ France ¦ Francia ¦ France ¦ Frankreich
+Spagna ¦ Spain ¦ España ¦ Espagne ¦ Spanien
+Foto consigliata ¦ Photo recommended ¦ Foto recomendada ¦ Photo conseillée ¦ Foto empfohlen
+Foto ammessa ¦ Photo optional ¦ Foto opcional ¦ Photo facultative ¦ Foto optional
+Senza foto ¦ No photo ¦ Sin foto ¦ Sans photo ¦ Ohne Foto
+Senza data di nascita ¦ No date of birth ¦ Sin fecha de nacimiento ¦ Sans date de naissance ¦ Ohne Geburtsdatum
+%@: al massimo %d pagine. ¦ %@: %d pages at most. ¦ %@: %d páginas como máximo. ¦ %@ : %d pages au maximum. ¦ %@: höchstens %d Seiten.
+%@: i CV si scrivono in %@, questo è in %@ ¦ %@: CVs are written in %@, this one is in %@ ¦ %@: los CV se escriben en %@, este está en %@ ¦ %@ : les CV s'écrivent en %@, celui-ci est en %@ ¦ %@: Lebensläufe werden auf %@ geschrieben, dieser ist auf %@
+%@: il formato della pagina è %@ ¦ %@: the page size is %@ ¦ %@: el formato de página es %@ ¦ %@ : le format de page est %@ ¦ %@: das Seitenformat ist %@
+%@: la data di nascita è sconsigliata ¦ %@: leave out your date of birth ¦ %@: no se recomienda la fecha de nacimiento ¦ %@ : la date de naissance est déconseillée ¦ %@: das Geburtsdatum wird nicht empfohlen
+%@: la foto è sconsigliata ¦ %@: leave out the photo ¦ %@: no se recomienda la foto ¦ %@ : la photo est déconseillée ¦ %@: ein Foto wird nicht empfohlen
+%@: la nazionalità di solito non si scrive ¦ %@: nationality is usually left out ¦ %@: la nacionalidad no se suele indicar ¦ %@ : la nationalité n'est généralement pas indiquée ¦ %@: die Staatsangehörigkeit wird meist weggelassen
+%@: una foto è attesa ¦ %@: a photo is expected ¦ %@: se espera una foto ¦ %@ : une photo est attendue ¦ %@: ein Foto wird erwartet
+%d pagine con meno di tre anni di esperienza ¦ %d pages with less than three years of experience ¦ %d páginas con menos de tres años de experiencia ¦ %d pages avec moins de trois ans d'expérience ¦ %d Seiten bei weniger als drei Jahren Erfahrung
+%d pagine: troppe ¦ %d pages: too many ¦ %d páginas: demasiadas ¦ %d pages : trop ¦ %d Seiten: zu viele
+Aggiungi due o tre punti con attività e risultati. ¦ Add two or three bullet points with tasks and results. ¦ Añade dos o tres viñetas con tareas y resultados. ¦ Ajoutez deux ou trois puces avec missions et résultats. ¦ Füge zwei oder drei Punkte mit Aufgaben und Ergebnissen hinzu.
+Aggiungi un titolo professionale ¦ Add a job title ¦ Añade un puesto ¦ Ajoutez un intitulé de poste ¦ Füge eine Berufsbezeichnung hinzu
+Alcuni caratteri non si estraggono dal PDF ¦ Some characters can't be extracted from the PDF ¦ Algunos caracteres no se extraen del PDF ¦ Certains caractères ne s'extraient pas du PDF ¦ Einige Zeichen lassen sich nicht aus dem PDF extrahieren
+Aumenta il corpo del testo o la densità, oppure aggiungi contenuto. ¦ Increase the text size or density, or add content. ¦ Aumenta el tamaño del texto o la densidad, o añade contenido. ¦ Augmentez la taille du texte ou la densité, ou ajoutez du contenu. ¦ Erhöhe Schriftgröße oder Dichte oder füge Inhalt hinzu.
+Con due colonne alcuni ATS mescolano i blocchi. Per i portali usa «PDF per ATS». ¦ With two columns some ATS mix up the blocks. For job portals use “PDF for ATS”. ¦ Con dos columnas algunos ATS mezclan los bloques. Para los portales usa «PDF para ATS». ¦ Avec deux colonnes, certains ATS mélangent les blocs. Pour les portails, utilisez « PDF pour ATS ». ¦ Bei zwei Spalten vermischen manche ATS die Blöcke. Für Jobportale „PDF für ATS“ verwenden.
+Contrasto %.1f:1, ne serve almeno 3:1 per titoli e icone. ¦ Contrast %.1f:1; headings and icons need at least 3:1. ¦ Contraste %.1f:1; títulos e iconos necesitan al menos 3:1. ¦ Contraste %.1f:1 ; titres et icônes demandent au moins 3:1. ¦ Kontrast %.1f:1; Überschriften und Symbole brauchen mindestens 3:1.
+Contrasto %.1f:1, ne serve almeno 4,5:1. ¦ Contrast %.1f:1; at least 4.5:1 is needed. ¦ Contraste %.1f:1; se necesita al menos 4,5:1. ¦ Contraste %.1f:1 ; il faut au moins 4,5:1. ¦ Kontrast %.1f:1; mindestens 4,5:1 nötig.
+Dal PDF non si estrae testo ¦ No text can be extracted from the PDF ¦ No se extrae texto del PDF ¦ Aucun texte ne s'extrait du PDF ¦ Aus dem PDF lässt sich kein Text extrahieren
+Data d'inizio nel futuro ¦ Start date in the future ¦ Fecha de inicio en el futuro ¦ Date de début dans le futur ¦ Beginn liegt in der Zukunft
+Di solito è un indirizzo web lungo: accorcialo. ¦ It's usually a long web address: shorten it. ¦ Suele ser una dirección web larga: acórtala. ¦ C'est souvent une longue adresse web : raccourcissez-la. ¦ Meist ist es eine lange Webadresse: kürze sie.
+Dividilo in due o accorcialo: sotto le 25 parole si legge al volo. ¦ Split or shorten it: under 25 words it reads at a glance. ¦ Divídelo o acórtalo: con menos de 25 palabras se lee de un vistazo. ¦ Coupez-la ou raccourcissez-la : sous 25 mots, elle se lit d'un coup d'œil. ¦ Teile oder kürze ihn: unter 25 Wörtern liest er sich auf einen Blick.
+Formula debole: «%@» ¦ Weak phrasing: “%@” ¦ Expresión débil: «%@» ¦ Formulation faible : « %@ » ¦ Schwache Formulierung: „%@“
+Fra 40 e 80 parole è la misura giusta. ¦ 40 to 80 words is the right length. ¦ Entre 40 y 80 palabras es la medida justa. ¦ Entre 40 et 80 mots, c'est la bonne longueur. ¦ 40 bis 80 Wörter sind die richtige Länge.
+Gli ATS cercano parole chiave: le competenze sono il primo posto dove le trovano. ¦ ATS look for keywords: skills are the first place they find them. ¦ Los ATS buscan palabras clave: las competencias son el primer sitio donde las encuentran. ¦ Les ATS cherchent des mots-clés : les compétences sont le premier endroit où ils les trouvent. ¦ ATS suchen nach Schlüsselwörtern: die Kenntnisse sind der erste Ort, an dem sie sie finden.
+Gli ATS riconoscono meglio «%@». ¦ ATS recognize “%@” more reliably. ¦ Los ATS reconocen mejor «%@». ¦ Les ATS reconnaissent mieux « %@ ». ¦ ATS erkennen „%@“ zuverlässiger.
+Il colore d'accento è troppo chiaro ¦ The accent color is too light ¦ El color de acento es demasiado claro ¦ La couleur d'accent est trop claire ¦ Die Akzentfarbe ist zu hell
+Il contenuto di «%@» si legge sotto un'altra sezione ¦ The content of “%@” is read under another section ¦ El contenido de «%@» se lee bajo otra sección ¦ Le contenu de « %@ » est lu sous une autre section ¦ Der Inhalt von „%@“ wird unter einem anderen Abschnitt gelesen
+Il telefono non si legge nel PDF ¦ The phone number can't be read in the PDF ¦ El teléfono no se lee en el PDF ¦ Le téléphone n'est pas lisible dans le PDF ¦ Die Telefonnummer ist im PDF nicht lesbar
+Il testo si legge male sullo sfondo ¦ The text is hard to read on the background ¦ El texto se lee mal sobre el fondo ¦ Le texte se lit mal sur l'arrière-plan ¦ Der Text ist auf dem Hintergrund schlecht lesbar
+Il titolo «%@» non si legge nel PDF ¦ The heading “%@” can't be read in the PDF ¦ El título «%@» no se lee en el PDF ¦ Le titre « %@ » n'est pas lisible dans le PDF ¦ Die Überschrift „%@“ ist im PDF nicht lesbar
+Impaginazione a colonne ¦ Multi-column layout ¦ Maquetación en columnas ¦ Mise en page en colonnes ¦ Mehrspaltiges Layout
+In Italia quasi tutti i selezionatori lo chiedono in fondo al CV. ¦ In Italy almost every recruiter expects it at the bottom of the CV. ¦ En Italia casi todos los reclutadores lo piden al final del CV. ¦ En Italie, presque tous les recruteurs le demandent en bas du CV. ¦ In Italien erwarten fast alle Recruiter sie am Ende des Lebenslaufs.
+Indica almeno la città ¦ At least add your city ¦ Indica al menos la ciudad ¦ Indiquez au moins la ville ¦ Gib mindestens die Stadt an
+Indica le lingue che conosci ¦ List the languages you speak ¦ Indica los idiomas que conoces ¦ Indiquez les langues que vous parlez ¦ Gib an, welche Sprachen du sprichst
+L'email non si legge nel PDF ¦ The email can't be read in the PDF ¦ El correo no se lee en el PDF ¦ L'e-mail n'est pas lisible dans le PDF ¦ Die E-Mail ist im PDF nicht lesbar
+L'email non è valida ¦ The email isn't valid ¦ El correo no es válido ¦ L'e-mail n'est pas valide ¦ Die E-Mail ist ungültig
+L'email sembra poco professionale ¦ The email looks unprofessional ¦ El correo parece poco profesional ¦ L'e-mail semble peu professionnelle ¦ Die E-Mail wirkt unprofessionell
+L'intestazione occupa quasi un terzo della pagina ¦ The header takes up almost a third of the page ¦ El encabezado ocupa casi un tercio de la página ¦ L'en-tête occupe presque un tiers de la page ¦ Die Kopfzeile nimmt fast ein Drittel der Seite ein
+L'ultima pagina è quasi vuota ¦ The last page is almost empty ¦ La última página está casi vacía ¦ La dernière page est presque vide ¦ Die letzte Seite ist fast leer
+La fine viene prima dell'inizio ¦ The end date is before the start date ¦ La fecha de fin es anterior a la de inicio ¦ La fin précède le début ¦ Das Ende liegt vor dem Beginn
+La foto è troppo grande per la pagina ¦ The photo is too large for the page ¦ La foto es demasiado grande para la página ¦ La photo est trop grande pour la page ¦ Das Foto ist zu groß für die Seite
+Le due colonne hanno altezze molto diverse ¦ The two columns have very different heights ¦ Las dos columnas tienen alturas muy distintas ¦ Les deux colonnes ont des hauteurs très différentes ¦ Die beiden Spalten sind sehr unterschiedlich hoch
+Manca il consenso al trattamento dei dati ¦ The data processing consent is missing ¦ Falta el consentimiento de tratamiento de datos ¦ Le consentement au traitement des données manque ¦ Die Einwilligung zur Datenverarbeitung fehlt
+Manca il numero di telefono ¦ The phone number is missing ¦ Falta el teléfono ¦ Le numéro de téléphone manque ¦ Die Telefonnummer fehlt
+Manca il profilo ¦ The profile is missing ¦ Falta el perfil ¦ Le profil manque ¦ Das Profil fehlt
+Manca l'email ¦ The email is missing ¦ Falta el correo ¦ L'e-mail manque ¦ Die E-Mail fehlt
+Manca nome o cognome ¦ First or last name is missing ¦ Falta el nombre o los apellidos ¦ Le prénom ou le nom manque ¦ Vor- oder Nachname fehlt
+Mancano esperienze e formazione ¦ Experience and education are missing ¦ Faltan experiencia y formación ¦ Expérience et formation manquent ¦ Erfahrung und Ausbildung fehlen
+Mancano le competenze ¦ Skills are missing ¦ Faltan las competencias ¦ Les compétences manquent ¦ Kenntnisse fehlen
+Meglio nome.cognome@…: è la prima cosa che legge chi seleziona. ¦ Better firstname.lastname@…: it's the first thing a recruiter reads. ¦ Mejor nombre.apellido@…: es lo primero que lee quien selecciona. ¦ Mieux vaut prenom.nom@… : c'est la première chose que lit le recruteur. ¦ Besser vorname.nachname@…: das liest ein Recruiter zuerst.
+Meglio un verbo d'azione: «ho sviluppato», «ho ridotto», «ho coordinato». ¦ Use an action verb instead: “developed”, “reduced”, “led”. ¦ Mejor un verbo de acción: «desarrollé», «reduje», «coordiné». ¦ Préférez un verbe d'action : « développé », « réduit », « coordonné ». ¦ Besser ein aktives Verb: „entwickelt“, „reduziert“, „koordiniert“.
+Metà pagina è vuota ¦ Half the page is empty ¦ Media página está vacía ¦ La moitié de la page est vide ¦ Die halbe Seite ist leer
+Molti selezionatori filtrano per zona. ¦ Many recruiters filter by location. ¦ Muchos reclutadores filtran por zona. ¦ Beaucoup de recruteurs filtrent par zone. ¦ Viele Recruiter filtern nach Region.
+Nel testo estratto risulta «%@». ¦ The extracted text reads “%@”. ¦ En el texto extraído aparece «%@». ¦ Le texte extrait donne « %@ ». ¦ Im extrahierten Text steht „%@“.
+Nessun risultato misurabile ¦ No measurable results ¦ Ningún resultado medible ¦ Aucun résultat mesurable ¦ Keine messbaren Ergebnisse
+Nome e cognome si leggono attaccati ¦ First and last name are read as one word ¦ Nombre y apellido se leen juntos ¦ Prénom et nom sont lus collés ¦ Vor- und Nachname werden zusammengeschrieben gelesen
+Oltre i 100 caratteri l'occhio si perde: aumenta i margini o il corpo. ¦ Beyond 100 characters the eye gets lost: increase the margins or text size. ¦ Más allá de 100 caracteres el ojo se pierde: aumenta los márgenes o el tamaño. ¦ Au-delà de 100 caractères, l'œil se perd : augmentez les marges ou la taille. ¦ Über 100 Zeichen verliert sich das Auge: vergrößere Ränder oder Schrift.
+Oltre le 90 parole non lo legge nessuno: tieni solo l'essenziale. ¦ Beyond 90 words nobody reads it: keep only the essentials. ¦ Más de 90 palabras no las lee nadie: deja solo lo esencial. ¦ Au-delà de 90 mots, personne ne le lit : gardez l'essentiel. ¦ Über 90 Wörter liest niemand: behalte nur das Wesentliche.
+Parole spezzate con il trattino a fine riga ¦ Words hyphenated at line ends ¦ Palabras cortadas con guion al final de línea ¦ Mots coupés par un trait d'union en fin de ligne ¦ Am Zeilenende getrennte Wörter
+Profilo molto breve (%d parole) ¦ Very short profile (%d words) ¦ Perfil muy breve (%d palabras) ¦ Profil très court (%d mots) ¦ Sehr kurzes Profil (%d Wörter)
+Profilo troppo lungo (%d parole) ¦ Profile too long (%d words) ¦ Perfil demasiado largo (%d palabras) ¦ Profil trop long (%d mots) ¦ Profil zu lang (%d Wörter)
+Punti elenco con punteggiatura finale mista ¦ Bullet points with mixed end punctuation ¦ Viñetas con puntuación final mixta ¦ Puces avec ponctuation finale mélangée ¦ Aufzählungspunkte mit uneinheitlichem Satzende
+Punto troppo breve: «%@» ¦ Bullet point too short: “%@” ¦ Viñeta demasiado breve: «%@» ¦ Puce trop courte : « %@ » ¦ Punkt zu kurz: „%@“
+Punto troppo lungo (%d parole) ¦ Bullet point too long (%d words) ¦ Viñeta demasiado larga (%d palabras) ¦ Puce trop longue (%d mots) ¦ Punkt zu lang (%d Wörter)
+Può portare a scartare il CV per evitare discriminazioni. ¦ It can get the CV rejected to avoid discrimination. ¦ Puede hacer que descarten el CV para evitar discriminaciones. ¦ Le CV peut être écarté pour éviter toute discrimination. ¦ Der Lebenslauf kann deshalb aussortiert werden, um Diskriminierung zu vermeiden.
+Riduci la foto o il titolo: il contenuto deve arrivare prima. ¦ Shrink the photo or title: the content should come sooner. ¦ Reduce la foto o el título: el contenido debe llegar antes. ¦ Réduisez la photo ou le titre : le contenu doit arriver plus tôt. ¦ Verkleinere Foto oder Titel: der Inhalt soll früher beginnen.
+Righe molto lunghe (circa %d caratteri) ¦ Very long lines (about %d characters) ¦ Líneas muy largas (unos %d caracteres) ¦ Lignes très longues (environ %d caractères) ¦ Sehr lange Zeilen (etwa %d Zeichen)
+Scegli: tutti con il punto finale o tutti senza. ¦ Choose: all with a final period or none. ¦ Elige: todas con punto final o ninguna. ¦ Choisissez : toutes avec un point final ou aucune. ¦ Entscheide dich: alle mit Schlusspunkt oder keiner.
+Se in quel periodo hai studiato o fatto altro, scrivilo. ¦ If you studied or did something else in that period, say so. ¦ Si en ese periodo estudiaste o hiciste otra cosa, escríbelo. ¦ Si vous avez étudié ou fait autre chose pendant cette période, indiquez-le. ¦ Wenn du in der Zeit studiert oder etwas anderes gemacht hast, schreib es dazu.
+Spazi doppi o prima della punteggiatura ¦ Double spaces or spaces before punctuation ¦ Espacios dobles o antes de la puntuación ¦ Doubles espaces ou espaces avant la ponctuation ¦ Doppelte Leerzeichen oder Leerzeichen vor Satzzeichen
+Sposta una sezione dall'altra parte (Stile → Colonne). ¦ Move a section to the other side (Style → Columns). ¦ Mueve una sección al otro lado (Estilo → Columnas). ¦ Déplacez une section de l'autre côté (Style → Colonnes). ¦ Verschiebe einen Abschnitt auf die andere Seite (Stil → Spalten).
+Titolo non standard: «%@» ¦ Non-standard heading: “%@” ¦ Título no estándar: «%@» ¦ Titre non standard : « %@ » ¦ Unübliche Überschrift: „%@“
+Tre o quattro righe in apertura: chi sei, cosa sai fare, cosa cerchi. ¦ Three or four opening lines: who you are, what you can do, what you're looking for. ¦ Tres o cuatro líneas al principio: quién eres, qué sabes hacer, qué buscas. ¦ Trois ou quatre lignes d'ouverture : qui vous êtes, ce que vous savez faire, ce que vous cherchez. ¦ Drei, vier Zeilen zu Beginn: wer du bist, was du kannst, was du suchst.
+Un ATS legge «ma-» e «turata» come due parole diverse. ¦ An ATS reads “manage-” and “ment” as two different words. ¦ Un ATS lee «ges-» y «tión» como dos palabras distintas. ¦ Un ATS lit « ges- » et « tion » comme deux mots différents. ¦ Ein ATS liest „Manage-“ und „ment“ als zwei verschiedene Wörter.
+Un ATS non leggerebbe niente. ¦ An ATS wouldn't read anything. ¦ Un ATS no leería nada. ¦ Un ATS ne lirait rien. ¦ Ein ATS würde nichts lesen.
+Un numero colpisce più di un aggettivo: «tempi ridotti del 30%%», «20 clienti seguiti». ¦ A number says more than an adjective: “cut lead times by 30%%”, “managed 20 clients”. ¦ Un número impacta más que un adjetivo: «tiempos reducidos un 30 %%», «20 clientes atendidos». ¦ Un chiffre frappe plus qu'un adjectif : « délais réduits de 30 %% », « 20 clients suivis ». ¦ Eine Zahl wirkt stärker als ein Adjektiv: „Durchlaufzeit um 30 %% gesenkt“, „20 Kunden betreut“.
+Un periodo di %d mesi senza esperienze ¦ A %d-month gap with no experience ¦ Un periodo de %d meses sin experiencia ¦ Une période de %d mois sans expérience ¦ Eine Lücke von %d Monaten ohne Erfahrung
+Un punto efficace dice cosa hai fatto e con quale risultato. ¦ A strong bullet point says what you did and with what result. ¦ Una buena viñeta dice qué hiciste y con qué resultado. ¦ Une bonne puce dit ce que vous avez fait et avec quel résultat. ¦ Ein guter Punkt sagt, was du getan hast und mit welchem Ergebnis.
+Un selezionatore straniero, e il suo ATS, cercano parole chiave nella loro lingua. ¦ A foreign recruiter, and their ATS, search for keywords in their own language. ¦ Un reclutador extranjero, y su ATS, buscan palabras clave en su idioma. ¦ Un recruteur étranger, et son ATS, cherchent des mots-clés dans leur langue. ¦ Ausländische Recruiter und ihre ATS suchen Schlüsselwörter in ihrer Sprache.
+Un testo esce dal margine ¦ Some text runs past the margin ¦ Un texto sale del margen ¦ Un texte dépasse de la marge ¦ Ein Text ragt über den Rand
+Una riga sotto il nome («Sviluppatore web», «Contabile») dice subito chi sei. ¦ A line under your name (“Web Developer”, “Accountant”) says right away who you are. ¦ Una línea bajo el nombre («Desarrollador web», «Contable») dice enseguida quién eres. ¦ Une ligne sous le nom (« Développeur web », « Comptable ») dit tout de suite qui vous êtes. ¦ Eine Zeile unter dem Namen („Webentwickler“, „Buchhalterin“) sagt sofort, wer du bist.
+Va bene da stampare e da mandare per email; per i portali di candidatura esporta anche il «PDF per ATS». ¦ Fine for printing and emailing; for application portals also export the “PDF for ATS”. ¦ Vale para imprimir y enviar por correo; para portales de empleo exporta también el «PDF para ATS». ¦ Convient pour l'impression et l'e-mail ; pour les portails de candidature, exportez aussi le « PDF pour ATS ». ¦ Gut zum Drucken und Mailen; für Bewerbungsportale zusätzlich das „PDF für ATS“ exportieren.
+«%@» compare in più gruppi di competenze ¦ “%@” appears in more than one skill group ¦ «%@» aparece en varios grupos de competencias ¦ « %@ » apparaît dans plusieurs groupes de compétences ¦ „%@“ steht in mehreren Kenntnisgruppen
+«%@» non dice cosa hai fatto ¦ “%@” doesn't say what you did ¦ «%@» no dice qué hiciste ¦ « %@ » ne dit pas ce que vous avez fait ¦ „%@“ sagt nicht, was du gemacht hast
+«%@» non ha date ¦ “%@” has no dates ¦ «%@» no tiene fechas ¦ « %@ » n'a pas de dates ¦ „%@“ hat keine Daten
+Adatta le pagine ¦ Fit the pages ¦ Ajustar las páginas ¦ Ajuster les pages ¦ Seiten anpassen
+Adattato al %d%% ¦ Scaled to %d%% ¦ Ajustado al %d%% ¦ Ajusté à %d %% ¦ Angepasst auf %d %%
+Con poca esperienza una pagina basta: nascondi le voci meno utili o adatta il CV a una pagina. ¦ With little experience one page is enough: hide the least useful entries or fit the CV to one page. ¦ Con poca experiencia basta una página: oculta las entradas menos útiles o ajusta el CV a una página. ¦ Avec peu d'expérience, une page suffit : masquez les éléments les moins utiles ou ajustez le CV à une page. ¦ Mit wenig Erfahrung reicht eine Seite: Blenden Sie die unwichtigsten Einträge aus oder passen Sie den Lebenslauf an eine Seite an.
+Il CV si adatta da solo alle pagine scelte: testo, spazi, nome e foto ¦ The CV fits itself to the chosen pages: text, spacing, name and photo ¦ El CV se ajusta solo a las páginas elegidas: texto, espacios, nombre y foto ¦ Le CV s'ajuste tout seul aux pages choisies : texte, espaces, nom et photo ¦ Der Lebenslauf passt sich selbst an die gewählten Seiten an: Text, Abstände, Name und Foto
+Libere ¦ Free ¦ Libres ¦ Libres ¦ Frei
+Non entra in %d pagine nemmeno stringendo: nascondi qualche voce ¦ Doesn't fit in %d pages even when tightened: hide some entries ¦ No cabe en %d páginas ni compactándolo: oculta alguna entrada ¦ Ne tient pas sur %d pages même resserré : masquez quelques éléments ¦ Passt auch verdichtet nicht auf %d Seiten: Blenden Sie einige Einträge aus
+Poche righe su una pagina nuova sembrano un errore: adatta il CV a una pagina in meno. ¦ A few lines on a new page look like a mistake: fit the CV to one page less. ¦ Unas pocas líneas en una página nueva parecen un error: ajusta el CV a una página menos. ¦ Quelques lignes sur une nouvelle page ressemblent à une erreur : ajustez le CV à une page de moins. ¦ Ein paar Zeilen auf einer neuen Seite wirken wie ein Fehler: Passen Sie den Lebenslauf an eine Seite weniger an.
+Non entra in una pagina nemmeno stringendo: nascondi qualche voce ¦ Doesn't fit on one page even when tightened: hide some entries ¦ No cabe en una página ni compactándolo: oculta alguna entrada ¦ Ne tient pas sur une page même resserré : masquez quelques éléments ¦ Passt auch verdichtet nicht auf eine Seite: Blenden Sie einige Einträge aus

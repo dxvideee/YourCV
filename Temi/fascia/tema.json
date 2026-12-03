@@ -1,0 +1,25 @@
+{
+  "id": "fascia",
+  "nome": "Fascia",
+  "descrizione": "Intestazione su una fascia di colore a tutta larghezza, testo su una colonna: deciso ma ordinato.",
+  "disposizione": "una-colonna",
+  "gettoni": {
+    "densita": "normale",
+    "formaPunti": "disco",
+    "latoBarra": "sinistra",
+    "fotoDimensione": 100,
+    "icone": "si",
+    "sfondo": "#ffffff",
+    "coppiaCaratteri": "playfair-dmsans",
+    "corpo": 9.5,
+    "accento": "#1e3a5f",
+    "colore": "#1c2430",
+    "margini": 44,
+    "titoloCaso": "maiuscolo",
+    "titoloDecorazione": "filetto",
+    "posizioneDate": "destra",
+    "foto": "cerchio",
+    "formatoDate": "mm/aaaa"
+  },
+  "colonne": {}
+}

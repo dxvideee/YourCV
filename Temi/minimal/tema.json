@@ -1,0 +1,25 @@
+{
+  "id": "minimal",
+  "nome": "Minimal",
+  "descrizione": "Una colonna essenziale, tanto spazio bianco, nessuna decorazione: la scelta più sicura per gli ATS.",
+  "disposizione": "una-colonna",
+  "gettoni": {
+    "densita": "normale",
+    "formaPunti": "trattino",
+    "latoBarra": "sinistra",
+    "fotoDimensione": 100,
+    "icone": "no",
+    "sfondo": "#ffffff",
+    "coppiaCaratteri": "manrope",
+    "corpo": 9.5,
+    "accento": "#111827",
+    "colore": "#1f2328",
+    "margini": 48,
+    "titoloCaso": "maiuscolo",
+    "titoloDecorazione": "senza",
+    "posizioneDate": "destra",
+    "foto": "no",
+    "formatoDate": "Mese aaaa"
+  },
+  "colonne": {}
+}

@@ -1,0 +1,11 @@
+.tema-classico .intestazione { flex-direction: row; align-items: center; padding-bottom: calc(var(--gap-sezione) * .6); border-bottom: 1.5px solid var(--accento); margin-bottom: var(--gap-sezione); }
+.tema-classico .intestazione .nome { font-size: calc(var(--corpo) * 2.7); font-weight: 600; letter-spacing: -.01em; }
+.tema-classico .intestazione .nome .c { font-weight: 300; }
+.tema-classico .intestazione .titolo-prof { font-family: var(--font-titoli); font-size: calc(var(--corpo) * 1.1); letter-spacing: .02em; margin-top: 3px; }
+.tema-classico .titolo-sezione { color: var(--accento); }
+.tema-classico .voce-contatti { margin-bottom: 0; }
+.tema-classico .v-titolo { font-family: var(--font-titoli); font-weight: 600; font-size: .98em; }
+.tema-classico .contatti-sezione-riga ul.contatti { column-gap: calc(var(--corpo) * 1.2); }
+.tema-classico .sezione-competenze .voce { display: block; }
+.tema-classico .sezione-competenze .v-titolo { display: inline; }
+.tema-classico ul.contatti .icona { display: none; }

@@ -1,0 +1,201 @@
+%@ copia ¦ %@ copy ¦ %@ copia ¦ %@ copie ¦ %@ Kopie
+%d campi da verificare ¦ %d fields to check ¦ %d campos por revisar ¦ %d champs à vérifier ¦ %d Felder prüfen
+%d pagine ¦ %d pages ¦ %d páginas ¦ %d pages ¦ %d Seiten
+1 campo da verificare ¦ 1 field to check ¦ 1 campo por revisar ¦ 1 champ à vérifier ¦ 1 Feld prüfen
+1 pagina ¦ 1 page ¦ 1 página ¦ 1 page ¦ 1 Seite
+1 pagina se hai poca esperienza ¦ 1 page if you have little experience ¦ 1 página si tienes poca experiencia ¦ 1 page si vous avez peu d'expérience ¦ 1 Seite bei wenig Berufserfahrung
+fino a %d pagine ¦ up to %d pages ¦ hasta %d páginas ¦ jusqu'à %d pages ¦ bis zu %d Seiten
+A destra ¦ Right ¦ A la derecha ¦ À droite ¦ Rechts
+A sinistra ¦ Left ¦ A la izquierda ¦ À gauche ¦ Links
+Adatta alla larghezza ¦ Fit to Width ¦ Ajustar al ancho ¦ Ajuster à la largeur ¦ An Breite anpassen
+Aggiungi ¦ Add ¦ Añadir ¦ Ajouter ¦ Hinzufügen
+Aggiungi: %@ ¦ Add: %@ ¦ Añadir: %@ ¦ Ajouter : %@ ¦ Hinzufügen: %@
+Altre azioni ¦ More Actions ¦ Más acciones ¦ Autres actions ¦ Weitere Aktionen
+Annulla ¦ Undo ¦ Deshacer ¦ Annuler ¦ Widerrufen
+Anno ¦ Year ¦ Año ¦ Année ¦ Jahr
+Apri ¦ Open ¦ Abrir ¦ Ouvrir ¦ Öffnen
+Avanzate ¦ Advanced ¦ Avanzado ¦ Avancé ¦ Erweitert
+Cartella dei CV ¦ CV Folder ¦ Carpeta de CV ¦ Dossier des CV ¦ Lebenslauf-Ordner
+Centra sul viso ¦ Center on Face ¦ Centrar en la cara ¦ Centrer sur le visage ¦ Auf Gesicht zentrieren
+Chiudi ¦ Close ¦ Cerrar ¦ Fermer ¦ Schließen
+Colonne ¦ Columns ¦ Columnas ¦ Colonnes ¦ Spalten
+Colori ¦ Colors ¦ Colores ¦ Couleurs ¦ Farben
+Come il Mac (%@) ¦ Same as Mac (%@) ¦ Como el Mac (%@) ¦ Comme le Mac (%@) ¦ Wie der Mac (%@)
+Come il modello ¦ Same as Template ¦ Como la plantilla ¦ Comme le modèle ¦ Wie die Vorlage
+Come il tema ¦ Same as Template ¦ Como la plantilla ¦ Comme le modèle ¦ Wie die Vorlage
+Conferma ¦ Confirm ¦ Confirmar ¦ Confirmer ¦ Bestätigen
+Contenuto ¦ Content ¦ Contenido ¦ Contenu ¦ Inhalt
+Copia ¦ Copy ¦ Copiar ¦ Copier ¦ Kopieren
+Correggi ¦ Fix ¦ Corregir ¦ Corriger ¦ Beheben
+Correggi automaticamente (si può annullare) ¦ Fix automatically (can be undone) ¦ Corregir automáticamente (se puede deshacer) ¦ Corriger automatiquement (annulable) ¦ Automatisch beheben (kann widerrufen werden)
+Corsivo ¦ Italic ¦ Cursiva ¦ Italique ¦ Kursiv
+Crea ¦ Create ¦ Crear ¦ Créer ¦ Erstellen
+CSS applicato sopra al modello. ¦ CSS applied on top of the template. ¦ CSS aplicado sobre la plantilla. ¦ CSS appliqué par-dessus le modèle. ¦ CSS, das über die Vorlage gelegt wird.
+Da verificare ¦ To Check ¦ Por revisar ¦ À vérifier ¦ Zu prüfen
+Da verificare: letto dal file in modo non certo ¦ To check: not read reliably from the file ¦ Por revisar: no se leyó con seguridad del archivo ¦ À vérifier : lu de façon incertaine dans le fichier ¦ Zu prüfen: aus der Datei nicht sicher gelesen
+Dimensione ¦ Size ¦ Tamaño ¦ Taille ¦ Größe
+Dimensione reale ¦ Actual Size ¦ Tamaño real ¦ Taille réelle ¦ Originalgröße
+Disponibile su questo Mac ¦ Available on this Mac ¦ Disponible en este Mac ¦ Disponible sur ce Mac ¦ Auf diesem Mac verfügbar
+Documento ¦ Document ¦ Documento ¦ Document ¦ Dokument
+Duplica ¦ Duplicate ¦ Duplicar ¦ Dupliquer ¦ Duplizieren
+Errore ¦ Error ¦ Error ¦ Erreur ¦ Fehler
+Esporta ¦ Export ¦ Exportar ¦ Exporter ¦ Exportieren
+Esporta PDF… ¦ Export PDF… ¦ Exportar PDF… ¦ Exporter en PDF… ¦ PDF exportieren …
+Esporta in PDF (tieni premuto per gli altri formati) ¦ Export as PDF (hold for other formats) ¦ Exportar a PDF (mantén pulsado para otros formatos) ¦ Exporter en PDF (maintenez pour les autres formats) ¦ Als PDF exportieren (gedrückt halten für andere Formate)
+Esportato: %@ ¦ Exported: %@ ¦ Exportado: %@ ¦ Exporté : %@ ¦ Exportiert: %@
+Esportazione non riuscita: %@ ¦ Export failed: %@ ¦ No se pudo exportar: %@ ¦ Échec de l'exportation : %@ ¦ Export fehlgeschlagen: %@
+Forma ¦ Shape ¦ Forma ¦ Forme ¦ Form
+Formato ¦ Page Size ¦ Formato ¦ Format ¦ Format
+Foto ¦ Photo ¦ Foto ¦ Photo ¦ Foto
+Foto rimossa ¦ Photo removed ¦ Foto eliminada ¦ Photo supprimée ¦ Foto entfernt
+Generali ¦ General ¦ General ¦ Général ¦ Allgemein
+Giorno ¦ Day ¦ Día ¦ Jour ¦ Tag
+Grassetto ¦ Bold ¦ Negrita ¦ Gras ¦ Fett
+I tuoi CV ¦ Your CVs ¦ Tus CV ¦ Vos CV ¦ Deine Lebensläufe
+Il formato «%@» non si può importare. ¦ “%@” files can't be imported. ¦ Los archivos «%@» no se pueden importar. ¦ Les fichiers « %@ » ne peuvent pas être importés. ¦ „%@“-Dateien können nicht importiert werden.
+Il mio CV ¦ My CV ¦ Mi CV ¦ Mon CV ¦ Mein Lebenslauf
+Il server non risponde ¦ The server isn't responding ¦ El servidor no responde ¦ Le serveur ne répond pas ¦ Der Server antwortet nicht
+Il server risponde ¦ The server is responding ¦ El servidor responde ¦ Le serveur répond ¦ Der Server antwortet
+Impaginazione ¦ Layout ¦ Maquetación ¦ Mise en page ¦ Layout
+Importa ¦ Import ¦ Importar ¦ Importer ¦ Importieren
+Importa un CV ¦ Import a CV ¦ Importar un CV ¦ Importer un CV ¦ Lebenslauf importieren
+Importa… ¦ Import… ¦ Importar… ¦ Importer… ¦ Importieren …
+Importato da «%@» ¦ Imported from “%@” ¦ Importado de «%@» ¦ Importé de « %@ » ¦ Importiert aus „%@“
+Impossibile leggere l'immagine. ¦ The image can't be read. ¦ No se puede leer la imagen. ¦ Impossible de lire l'image. ¦ Das Bild kann nicht gelesen werden.
+Indirizzo ¦ Address ¦ Dirección ¦ Adresse ¦ Adresse
+Informazioni ¦ About ¦ Información ¦ À propos ¦ Info
+Ingrandimento ¦ Zoom ¦ Zoom ¦ Zoom ¦ Zoom
+Ingrandisci ¦ Zoom In ¦ Ampliar ¦ Zoom avant ¦ Vergrößern
+Inquadra il viso al centro della cornice ¦ Center the face in the frame ¦ Centra la cara en el marco ¦ Centre le visage dans le cadre ¦ Zentriert das Gesicht im Rahmen
+Inquadratura ¦ Framing ¦ Encuadre ¦ Cadrage ¦ Ausschnitt
+Intelligenza artificiale ¦ Artificial Intelligence ¦ Inteligencia artificial ¦ Intelligence artificielle ¦ Künstliche Intelligenz
+Ispettore ¦ Inspector ¦ Inspector ¦ Inspecteur ¦ Informationen
+Lascia una stella su GitHub ¦ Star on GitHub ¦ Dar una estrella en GitHub ¦ Mettre une étoile sur GitHub ¦ Auf GitHub einen Stern geben
+Laterale ¦ Side ¦ Lateral ¦ Latérale ¦ Seitlich
+Le consuetudini del paese a cui mandi il CV: l'esame ne tiene conto ¦ The conventions of the country you're applying to: the review takes them into account ¦ Las costumbres del país al que envías el CV: la revisión las tiene en cuenta ¦ Les usages du pays où vous postulez : l'analyse en tient compte ¦ Die Gepflogenheiten des Landes, in dem du dich bewirbst: die Prüfung berücksichtigt sie
+Le regole del paese a cui mandi il CV ¦ The rules of the country you're applying to ¦ Las reglas del país al que envías el CV ¦ Les règles du pays où vous postulez ¦ Die Regeln des Landes, in dem du dich bewirbst
+La lingua di titoli, date ed etichette nel PDF ¦ The language of headings, dates and labels in the PDF ¦ El idioma de títulos, fechas y etiquetas en el PDF ¦ La langue des titres, dates et libellés du PDF ¦ Die Sprache von Überschriften, Daten und Beschriftungen im PDF
+Lettura ¦ Reading ¦ Lectura ¦ Lecture ¦ Lesen
+Fatto ¦ Done ¦ Listo ¦ Terminé ¦ Fertig
+Libero e open source, con licenza MIT. ¦ Free and open source, MIT licensed. ¦ Libre y de código abierto, con licencia MIT. ¦ Libre et open source, sous licence MIT. ¦ Frei und Open Source, MIT-Lizenz.
+Lingua del CV ¦ CV Language ¦ Idioma del CV ¦ Langue du CV ¦ Sprache des Lebenslaufs
+Lingua dell'app ¦ App Language ¦ Idioma de la app ¦ Langue de l'app ¦ App-Sprache
+Mese ¦ Month ¦ Mes ¦ Mois ¦ Monat
+Modello ¦ Template ¦ Plantilla ¦ Modèle ¦ Vorlage
+Motore ¦ Engine ¦ Motor ¦ Moteur ¦ Modell
+Mostra ¦ Show ¦ Mostrar ¦ Afficher ¦ Anzeigen
+Mostra la foto ¦ Show Photo ¦ Mostrar la foto ¦ Afficher la photo ¦ Foto anzeigen
+Mostra nel CV ¦ Show in CV ¦ Mostrar en el CV ¦ Afficher dans le CV ¦ Im Lebenslauf zeigen
+Mostra nel Finder ¦ Show in Finder ¦ Mostrar en el Finder ¦ Afficher dans le Finder ¦ Im Finder zeigen
+Mostra o nascondi l'ispettore ¦ Show or Hide Inspector ¦ Mostrar u ocultar el inspector ¦ Afficher ou masquer l'inspecteur ¦ Informationen ein- oder ausblenden
+Nascondi ¦ Hide ¦ Ocultar ¦ Masquer ¦ Ausblenden
+Nascondi o mostra ¦ Hide or Show ¦ Ocultar o mostrar ¦ Masquer ou afficher ¦ Aus- oder einblenden
+Nessuna selezione ¦ No Selection ¦ Ninguna selección ¦ Aucune sélection ¦ Keine Auswahl
+Nuova sezione ¦ New Section ¦ Nueva sección ¦ Nouvelle section ¦ Neuer Abschnitt
+Nuova voce ¦ New Entry ¦ Nueva entrada ¦ Nouvelle entrée ¦ Neuer Eintrag
+Nuovo CV ¦ New CV ¦ Nuevo CV ¦ Nouveau CV ¦ Neuer Lebenslauf
+Nuovo CV… ¦ New CV… ¦ Nuevo CV… ¦ Nouveau CV… ¦ Neuer Lebenslauf …
+Operazione non riuscita: %@ ¦ The operation failed: %@ ¦ No se pudo completar: %@ ¦ L'opération a échoué : %@ ¦ Vorgang fehlgeschlagen: %@
+Ordine cronologico ¦ Chronological Order ¦ Orden cronológico ¦ Ordre chronologique ¦ Chronologische Reihenfolge
+PDF per ATS (una colonna, senza foto) ¦ PDF for ATS (one column, no photo) ¦ PDF para ATS (una columna, sin foto) ¦ PDF pour ATS (une colonne, sans photo) ¦ PDF für ATS (einspaltig, ohne Foto)
+Paese ¦ Country ¦ País ¦ Pays ¦ Land
+Paese dei CV nuovi ¦ Country for New CVs ¦ País de los CV nuevos ¦ Pays des nouveaux CV ¦ Land für neue Lebensläufe
+Pagine ¦ Pages ¦ Páginas ¦ Pages ¦ Seiten
+Principale ¦ Main ¦ Principal ¦ Principale ¦ Haupt
+Riduci ¦ Zoom Out ¦ Reducir ¦ Zoom arrière ¦ Verkleinern
+Rimuovi ¦ Remove ¦ Eliminar ¦ Supprimer ¦ Entfernen
+Rinomina ¦ Rename ¦ Renombrar ¦ Renommer ¦ Umbenennen
+Rinomina… ¦ Rename… ¦ Renombrar… ¦ Renommer… ¦ Umbenennen …
+Ripeti ¦ Redo ¦ Rehacer ¦ Rétablir ¦ Wiederholen
+Ripristina il modello ¦ Reset to Template ¦ Restablecer la plantilla ¦ Rétablir le modèle ¦ Vorlage wiederherstellen
+Salvataggio non riuscito: %@ ¦ Saving failed: %@ ¦ No se pudo guardar: %@ ¦ Échec de l'enregistrement : %@ ¦ Sichern fehlgeschlagen: %@
+Scegli o trascina qui una foto ¦ Choose or drop a photo here ¦ Elige o arrastra aquí una foto ¦ Choisissez ou déposez une photo ici ¦ Foto auswählen oder hierher ziehen
+Scegli paese, lingua e modello ¦ Choose country, language and template ¦ Elige país, idioma y plantilla ¦ Choisissez pays, langue et modèle ¦ Land, Sprache und Vorlage wählen
+Scegli un curriculum da importare ¦ Choose a CV to import ¦ Elige un CV para importar ¦ Choisissez un CV à importer ¦ Wähle einen Lebenslauf zum Importieren
+Scegli una foto per il CV ¦ Choose a photo for your CV ¦ Elige una foto para el CV ¦ Choisissez une photo pour le CV ¦ Wähle ein Foto für den Lebenslauf
+Scegli… ¦ Choose… ¦ Elegir… ¦ Choisir… ¦ Auswählen …
+Scheda ¦ Tab ¦ Pestaña ¦ Onglet ¦ Tab
+Se YourCV ti è utile, lascia una stella al progetto ¦ If YourCV is useful to you, star the project ¦ Si YourCV te resulta útil, dale una estrella al proyecto ¦ Si YourCV vous est utile, mettez une étoile au projet ¦ Wenn dir YourCV hilft, gib dem Projekt einen Stern
+Segnala un problema ¦ Report a Problem ¦ Informar de un problema ¦ Signaler un problème ¦ Problem melden
+Server compatibile OpenAI ¦ OpenAI-compatible server ¦ Servidor compatible con OpenAI ¦ Serveur compatible OpenAI ¦ OpenAI-kompatibler Server
+Serve solo a importare un CV esistente: riconosce sezioni e date quando le regole non bastano. Tutto resta sul Mac. ¦ Only used to import an existing CV: it recognizes sections and dates when the rules aren't enough. Everything stays on your Mac. ¦ Solo sirve para importar un CV existente: reconoce secciones y fechas cuando las reglas no bastan. Todo se queda en el Mac. ¦ Sert uniquement à importer un CV existant : reconnaît sections et dates quand les règles ne suffisent pas. Tout reste sur le Mac. ¦ Wird nur beim Importieren eines vorhandenen Lebenslaufs verwendet: erkennt Abschnitte und Daten, wenn die Regeln nicht reichen. Alles bleibt auf dem Mac.
+Sezione rimossa ¦ Section removed ¦ Sección eliminada ¦ Section supprimée ¦ Abschnitt entfernt
+Si può recuperare dal Cestino del Finder. ¦ You can recover it from the Trash in Finder. ¦ Puedes recuperarlo de la Papelera del Finder. ¦ Vous pouvez le récupérer dans la Corbeille du Finder. ¦ Du kannst ihn aus dem Papierkorb im Finder wiederherstellen.
+Sostituisci… ¦ Replace… ¦ Sustituir… ¦ Remplacer… ¦ Ersetzen …
+Sposta giù ¦ Move Down ¦ Bajar ¦ Descendre ¦ Nach unten
+Sposta nel Cestino ¦ Move to Trash ¦ Trasladar a la Papelera ¦ Placer dans la Corbeille ¦ In den Papierkorb legen
+Sposta su ¦ Move Up ¦ Subir ¦ Monter ¦ Nach oben
+Spostare «%@» nel Cestino? ¦ Move “%@” to the Trash? ¦ ¿Trasladar «%@» a la Papelera? ¦ Placer « %@ » dans la Corbeille ? ¦ „%@“ in den Papierkorb legen?
+«%@» spostato nel Cestino ¦ “%@” moved to the Trash ¦ «%@» trasladado a la Papelera ¦ « %@ » placé dans la Corbeille ¦ „%@“ in den Papierkorb gelegt
+Stella su GitHub ¦ Star on GitHub ¦ Estrella en GitHub ¦ Étoile sur GitHub ¦ Stern auf GitHub
+Stile ¦ Style ¦ Estilo ¦ Style ¦ Stil
+Struttura ¦ Structure ¦ Estructura ¦ Structure ¦ Struktur
+Testo ¦ Text ¦ Texto ¦ Texte ¦ Text
+Testo semplice ¦ Plain Text ¦ Texto sin formato ¦ Texte brut ¦ Reiner Text
+Titoli e voci ¦ Headings and Entries ¦ Títulos y entradas ¦ Titres et entrées ¦ Überschriften und Einträge
+Titolo ¦ Title ¦ Título ¦ Titre ¦ Titel
+Trascina per inquadrare ¦ Drag to frame ¦ Arrastra para encuadrar ¦ Faites glisser pour cadrer ¦ Zum Ausrichten ziehen
+Trascina qui un PDF, Word o un'immagine ¦ Drop a PDF, Word file or image here ¦ Arrastra aquí un PDF, un Word o una imagen ¦ Déposez ici un PDF, un Word ou une image ¦ PDF, Word-Datei oder Bild hierher ziehen
+Tutti i CV ¦ All CVs ¦ Todos los CV ¦ Tous les CV ¦ Alle Lebensläufe
+Usa l'intelligenza artificiale ¦ Use artificial intelligence ¦ Usar inteligencia artificial ¦ Utiliser l'intelligence artificielle ¦ Künstliche Intelligenz verwenden
+Verifica ¦ Check ¦ Comprobar ¦ Vérifier ¦ Prüfen
+Versione %@ ¦ Version %@ ¦ Versión %@ ¦ Version %@ ¦ Version %@
+Visibile ¦ Visible ¦ Visible ¦ Visible ¦ Sichtbar
+Voce rimossa ¦ Entry removed ¦ Entrada eliminada ¦ Entrée supprimée ¦ Eintrag entfernt
+YourCV su GitHub ¦ YourCV on GitHub ¦ YourCV en GitHub ¦ YourCV sur GitHub ¦ YourCV auf GitHub
+Zoom ¦ Zoom ¦ Zoom ¦ Zoom ¦ Zoom
+Apple Intelligence non è disponibile. ¦ Apple Intelligence isn't available. ¦ Apple Intelligence no está disponible. ¦ Apple Intelligence n'est pas disponible. ¦ Apple Intelligence ist nicht verfügbar.
+Apple Intelligence è disattivata nelle Impostazioni di Sistema. ¦ Apple Intelligence is turned off in System Settings. ¦ Apple Intelligence está desactivado en Ajustes del Sistema. ¦ Apple Intelligence est désactivé dans Réglages Système. ¦ Apple Intelligence ist in den Systemeinstellungen deaktiviert.
+Il modello di Apple Intelligence si sta ancora scaricando. ¦ The Apple Intelligence model is still downloading. ¦ El modelo de Apple Intelligence aún se está descargando. ¦ Le modèle Apple Intelligence est encore en cours de téléchargement. ¦ Das Apple Intelligence-Modell wird noch geladen.
+Questo Mac non supporta Apple Intelligence. ¦ This Mac doesn't support Apple Intelligence. ¦ Este Mac no es compatible con Apple Intelligence. ¦ Ce Mac ne prend pas en charge Apple Intelligence. ¦ Dieser Mac unterstützt Apple Intelligence nicht.
+Questo file non è un'immagine che si possa usare. ¦ This file isn't a usable image. ¦ Este archivo no es una imagen utilizable. ¦ Ce fichier n'est pas une image utilisable. ¦ Diese Datei ist kein verwendbares Bild.
+Risoluzione bassa: in stampa si vedrà sgranata. ¦ Low resolution: it will look grainy when printed. ¦ Resolución baja: impresa se verá pixelada. ¦ Résolution faible : elle sera pixellisée à l'impression. ¦ Geringe Auflösung: im Druck wirkt es körnig.
+Nessun volto riconosciuto: controlla l'inquadratura. ¦ No face detected: check the framing. ¦ No se ha detectado ninguna cara: revisa el encuadre. ¦ Aucun visage détecté : vérifiez le cadrage. ¦ Kein Gesicht erkannt: prüfe den Ausschnitt.
+Ci sono più persone: in un CV la foto è solo tua. ¦ There's more than one person: a CV photo should show only you. ¦ Hay varias personas: en un CV la foto es solo tuya. ¦ Il y a plusieurs personnes : sur un CV, la photo ne montre que vous. ¦ Mehrere Personen: im Lebenslauf zeigt das Foto nur dich.
+Lettura ATS ¦ ATS Readability ¦ Lectura ATS ¦ Lecture ATS ¦ ATS-Lesbarkeit
+Completezza ¦ Completeness ¦ Integridad ¦ Complétude ¦ Vollständigkeit
+Standard del paese ¦ Country Standards ¦ Normas del país ¦ Usages du pays ¦ Landesstandards
+Esame ¦ Review ¦ Revisión ¦ Analyse ¦ Prüfung
+Esame del CV ¦ CV Review ¦ Revisión del CV ¦ Analyse du CV ¦ Lebenslauf-Prüfung
+Esame in corso… ¦ Reviewing… ¦ Revisando… ¦ Analyse en cours… ¦ Wird geprüft …
+Esame non riuscito: %@ ¦ The review failed: %@ ¦ No se pudo revisar: %@ ¦ L'analyse a échoué : %@ ¦ Prüfung fehlgeschlagen: %@
+Esamina di nuovo ¦ Review Again ¦ Revisar de nuevo ¦ Analyser à nouveau ¦ Erneut prüfen
+Esamina il CV ¦ Review CV ¦ Revisar el CV ¦ Analyser le CV ¦ Lebenslauf prüfen
+Esamina il CV come un selezionatore e un ATS ¦ Review the CV as a recruiter and an ATS would ¦ Revisa el CV como un reclutador y un ATS ¦ Analysez le CV comme un recruteur et un ATS ¦ Prüfe den Lebenslauf wie ein Recruiter und ein ATS
+Il CV è cambiato dall'ultimo esame ¦ The CV has changed since the last review ¦ El CV ha cambiado desde la última revisión ¦ Le CV a changé depuis la dernière analyse ¦ Der Lebenslauf hat sich seit der letzten Prüfung geändert
+Il CV rispetta tutte le regole controllate. ¦ The CV meets every rule checked. ¦ El CV cumple todas las reglas revisadas. ¦ Le CV respecte toutes les règles vérifiées. ¦ Der Lebenslauf erfüllt alle geprüften Regeln.
+Niente da segnalare ¦ Nothing to Report ¦ Nada que señalar ¦ Rien à signaler ¦ Nichts zu melden
+Nessun rilievo in questa categoria. ¦ No findings in this category. ¦ Ninguna observación en esta categoría. ¦ Aucune remarque dans cette catégorie. ¦ Keine Hinweise in dieser Kategorie.
+Come lo legge un ATS ¦ How an ATS Reads It ¦ Cómo lo lee un ATS ¦ Comment un ATS le lit ¦ So liest es ein ATS
+Controlla come un ATS legge il PDF, cosa manca, l'impaginazione e le consuetudini del paese. ¦ Checks how an ATS reads the PDF, what's missing, the layout and the country's conventions. ¦ Comprueba cómo lee un ATS el PDF, qué falta, la maquetación y las costumbres del país. ¦ Vérifie comment un ATS lit le PDF, ce qui manque, la mise en page et les usages du pays. ¦ Prüft, wie ein ATS das PDF liest, was fehlt, das Layout und die Gepflogenheiten des Landes.
+Punteggio %d su 100 ¦ Score %d out of 100 ¦ Puntuación %d de 100 ¦ Score %d sur 100 ¦ Punktzahl %d von 100
+Punteggio %d su 100: %@ ¦ Score %d out of 100: %@ ¦ Puntuación %d de 100: %@ ¦ Score %d sur 100 : %@ ¦ Punktzahl %d von 100: %@
+%@: %d su 100 ¦ %@: %d out of 100 ¦ %@: %d de 100 ¦ %@ : %d sur 100 ¦ %@: %d von 100
+Ottimo ¦ Excellent ¦ Excelente ¦ Excellent ¦ Sehr gut
+Buono ¦ Good ¦ Bueno ¦ Bon ¦ Gut
+Da migliorare ¦ Needs Work ¦ Mejorable ¦ À améliorer ¦ Verbesserungswürdig
+Da rivedere ¦ Needs Revision ¦ Por revisar ¦ À revoir ¦ Überarbeiten
+Usa %@ ¦ Use %@ ¦ Usar %@ ¦ Utiliser %@ ¦ %@ verwenden
+Usa il titolo standard ¦ Use Standard Heading ¦ Usar el título estándar ¦ Utiliser le titre standard ¦ Standardüberschrift verwenden
+Nascondi la foto ¦ Hide Photo ¦ Ocultar la foto ¦ Masquer la photo ¦ Foto ausblenden
+Ancora %d pagine: nascondi le voci meno utili ¦ Still %d pages: hide the least useful entries ¦ Aún %d páginas: oculta las entradas menos útiles ¦ Encore %d pages : masquez les entrées les moins utiles ¦ Immer noch %d Seiten: blende die unwichtigsten Einträge aus
+Consenso ¦ Consent ¦ Consentimiento ¦ Consentement ¦ Einwilligung
+Errore di impaginazione: %@ ¦ Layout error: %@ ¦ Error de maquetación: %@ ¦ Erreur de mise en page : %@ ¦ Layoutfehler: %@
+Esportazione PDF non riuscita: %@ ¦ PDF export failed: %@ ¦ No se pudo exportar el PDF: %@ ¦ Échec de l'exportation PDF : %@ ¦ PDF-Export fehlgeschlagen: %@
+Caricamento della pagina non riuscito: %@ ¦ The page couldn't be loaded: %@ ¦ No se pudo cargar la página: %@ ¦ Impossible de charger la page : %@ ¦ Seite konnte nicht geladen werden: %@
+Il documento non si legge (%@). ¦ The document can't be read (%@). ¦ No se puede leer el documento (%@). ¦ Le document est illisible (%@). ¦ Das Dokument kann nicht gelesen werden (%@).
+Il documento non si legge: %@ ¦ The document can't be read: %@ ¦ No se puede leer el documento: %@ ¦ Le document est illisible : %@ ¦ Das Dokument kann nicht gelesen werden: %@
+Il documento è stato creato con una versione più recente (schema %d). ¦ The document was created with a newer version (schema %d). ¦ El documento se creó con una versión más reciente (esquema %d). ¦ Le document a été créé avec une version plus récente (schéma %d). ¦ Das Dokument wurde mit einer neueren Version erstellt (Schema %d).
+Il file non si apre. ¦ The file can't be opened. ¦ No se puede abrir el archivo. ¦ Le fichier ne s'ouvre pas. ¦ Die Datei lässt sich nicht öffnen.
+Il formato «%@» non è supportato. ¦ The “%@” format isn't supported. ¦ El formato «%@» no es compatible. ¦ Le format « %@ » n'est pas pris en charge. ¦ Das Format „%@“ wird nicht unterstützt.
+Nel file non c'è testo leggibile. ¦ The file has no readable text. ¦ El archivo no contiene texto legible. ¦ Le fichier ne contient pas de texte lisible. ¦ Die Datei enthält keinen lesbaren Text.
+L'IA locale ha risposto con un errore: %@ ¦ The local AI returned an error: %@ ¦ La IA local respondió con un error: %@ ¦ L'IA locale a renvoyé une erreur : %@ ¦ Die lokale KI hat einen Fehler gemeldet: %@
+L'IA locale non risponde. ¦ The local AI isn't responding. ¦ La IA local no responde. ¦ L'IA locale ne répond pas. ¦ Die lokale KI antwortet nicht.
+Risposta dell'IA non valida: %@ ¦ Invalid AI response: %@ ¦ Respuesta de la IA no válida: %@ ¦ Réponse de l'IA non valide : %@ ¦ Ungültige KI-Antwort: %@
+Modello «%@» non trovato. ¦ Template “%@” not found. ¦ No se encontró la plantilla «%@». ¦ Modèle « %@ » introuvable. ¦ Vorlage „%@“ nicht gefunden.
+Contatti: «%@» non riconosciuto ¦ Contact: “%@” not recognized ¦ Contacto: «%@» no reconocido ¦ Contact : « %@ » non reconnu ¦ Kontakt: „%@“ nicht erkannt
+IA non disponibile per «%@»: lette con le sole regole ¦ AI not available for “%@”: read with rules only ¦ IA no disponible para «%@»: leído solo con reglas ¦ IA indisponible pour « %@ » : lu avec les seules règles ¦ KI für „%@“ nicht verfügbar: nur mit Regeln gelesen
+Sezione «%@» non riconosciuta: importata come sezione personalizzata ¦ Section “%@” not recognized: imported as a custom section ¦ Sección «%@» no reconocida: importada como sección personalizada ¦ Section « %@ » non reconnue : importée comme section personnalisée ¦ Abschnitt „%@“ nicht erkannt: als eigener Abschnitt importiert
+%d righe lette dall'immagine della pagina %d: da verificare ¦ %d lines read from the image of page %d: please check ¦ %d líneas leídas de la imagen de la página %d: por revisar ¦ %d lignes lues dans l'image de la page %d : à vérifier ¦ %d Zeilen aus dem Bild von Seite %d gelesen: bitte prüfen
+Annulla|rinuncia ¦ Cancel ¦ Cancelar ¦ Annuler ¦ Abbrechen
+I menu File, Modifica e Finestra cambiano lingua al prossimo avvio. ¦ The File, Edit and Window menus change language the next time you open the app. ¦ Los menús Archivo, Edición y Ventana cambian de idioma la próxima vez que abras la app. ¦ Les menus Fichier, Édition et Fenêtre changent de langue au prochain lancement. ¦ Die Menüs „Ablage“, „Bearbeiten“ und „Fenster“ wechseln beim nächsten Start die Sprache.

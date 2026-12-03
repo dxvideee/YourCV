@@ -1,0 +1,2642 @@
+{
+ "%@ copia": {
+  "en": "%@ copy",
+  "es": "%@ copia",
+  "fr": "%@ copie",
+  "de": "%@ Kopie"
+ },
+ "%@: %d su 100": {
+  "en": "%@: %d out of 100",
+  "es": "%@: %d de 100",
+  "fr": "%@ : %d sur 100",
+  "de": "%@: %d von 100"
+ },
+ "%@: al massimo %d pagine.": {
+  "en": "%@: %d pages at most.",
+  "es": "%@: %d páginas como máximo.",
+  "fr": "%@ : %d pages au maximum.",
+  "de": "%@: höchstens %d Seiten."
+ },
+ "%@: i CV si scrivono in %@, questo è in %@": {
+  "en": "%@: CVs are written in %@, this one is in %@",
+  "es": "%@: los CV se escriben en %@, este está en %@",
+  "fr": "%@ : les CV s'écrivent en %@, celui-ci est en %@",
+  "de": "%@: Lebensläufe werden auf %@ geschrieben, dieser ist auf %@"
+ },
+ "%@: il formato della pagina è %@": {
+  "en": "%@: the page size is %@",
+  "es": "%@: el formato de página es %@",
+  "fr": "%@ : le format de page est %@",
+  "de": "%@: das Seitenformat ist %@"
+ },
+ "%@: la data di nascita è sconsigliata": {
+  "en": "%@: leave out your date of birth",
+  "es": "%@: no se recomienda la fecha de nacimiento",
+  "fr": "%@ : la date de naissance est déconseillée",
+  "de": "%@: das Geburtsdatum wird nicht empfohlen"
+ },
+ "%@: la foto è sconsigliata": {
+  "en": "%@: leave out the photo",
+  "es": "%@: no se recomienda la foto",
+  "fr": "%@ : la photo est déconseillée",
+  "de": "%@: ein Foto wird nicht empfohlen"
+ },
+ "%@: la nazionalità di solito non si scrive": {
+  "en": "%@: nationality is usually left out",
+  "es": "%@: la nacionalidad no se suele indicar",
+  "fr": "%@ : la nationalité n'est généralement pas indiquée",
+  "de": "%@: die Staatsangehörigkeit wird meist weggelassen"
+ },
+ "%@: una foto è attesa": {
+  "en": "%@: a photo is expected",
+  "es": "%@: se espera una foto",
+  "fr": "%@ : une photo est attendue",
+  "de": "%@: ein Foto wird erwartet"
+ },
+ "%d campi da verificare": {
+  "en": "%d fields to check",
+  "es": "%d campos por revisar",
+  "fr": "%d champs à vérifier",
+  "de": "%d Felder prüfen"
+ },
+ "%d pagine": {
+  "en": "%d pages",
+  "es": "%d páginas",
+  "fr": "%d pages",
+  "de": "%d Seiten"
+ },
+ "%d pagine con meno di tre anni di esperienza": {
+  "en": "%d pages with less than three years of experience",
+  "es": "%d páginas con menos de tres años de experiencia",
+  "fr": "%d pages avec moins de trois ans d'expérience",
+  "de": "%d Seiten bei weniger als drei Jahren Erfahrung"
+ },
+ "%d pagine: troppe": {
+  "en": "%d pages: too many",
+  "es": "%d páginas: demasiadas",
+  "fr": "%d pages : trop",
+  "de": "%d Seiten: zu viele"
+ },
+ "%d righe lette dall'immagine della pagina %d: da verificare": {
+  "en": "%d lines read from the image of page %d: please check",
+  "es": "%d líneas leídas de la imagen de la página %d: por revisar",
+  "fr": "%d lignes lues dans l'image de la page %d : à vérifier",
+  "de": "%d Zeilen aus dem Bild von Seite %d gelesen: bitte prüfen"
+ },
+ "1 campo da verificare": {
+  "en": "1 field to check",
+  "es": "1 campo por revisar",
+  "fr": "1 champ à vérifier",
+  "de": "1 Feld prüfen"
+ },
+ "1 pagina": {
+  "en": "1 page",
+  "es": "1 página",
+  "fr": "1 page",
+  "de": "1 Seite"
+ },
+ "1 pagina se hai poca esperienza": {
+  "en": "1 page if you have little experience",
+  "es": "1 página si tienes poca experiencia",
+  "fr": "1 page si vous avez peu d'expérience",
+  "de": "1 Seite bei wenig Berufserfahrung"
+ },
+ "A destra": {
+  "en": "Right",
+  "es": "A la derecha",
+  "fr": "À droite",
+  "de": "Rechts"
+ },
+ "A sinistra": {
+  "en": "Left",
+  "es": "A la izquierda",
+  "fr": "À gauche",
+  "de": "Links"
+ },
+ "Accento": {
+  "en": "Accent",
+  "es": "Acento",
+  "fr": "Accent",
+  "de": "Akzent"
+ },
+ "Adatta alla larghezza": {
+  "en": "Fit to Width",
+  "es": "Ajustar al ancho",
+  "fr": "Ajuster à la largeur",
+  "de": "An Breite anpassen"
+ },
+ "Adatta le pagine": {
+  "en": "Fit the pages",
+  "es": "Ajustar las páginas",
+  "fr": "Ajuster les pages",
+  "de": "Seiten anpassen"
+ },
+ "Adattato al %d%%": {
+  "en": "Scaled to %d%%",
+  "es": "Ajustado al %d%%",
+  "fr": "Ajusté à %d %%",
+  "de": "Angepasst auf %d %%"
+ },
+ "Aggiungi": {
+  "en": "Add",
+  "es": "Añadir",
+  "fr": "Ajouter",
+  "de": "Hinzufügen"
+ },
+ "Aggiungi due o tre punti con attività e risultati.": {
+  "en": "Add two or three bullet points with tasks and results.",
+  "es": "Añade dos o tres viñetas con tareas y resultados.",
+  "fr": "Ajoutez deux ou trois puces avec missions et résultats.",
+  "de": "Füge zwei oder drei Punkte mit Aufgaben und Ergebnissen hinzu."
+ },
+ "Aggiungi un titolo professionale": {
+  "en": "Add a job title",
+  "es": "Añade un puesto",
+  "fr": "Ajoutez un intitulé de poste",
+  "de": "Füge eine Berufsbezeichnung hinzu"
+ },
+ "Aggiungi: %@": {
+  "en": "Add: %@",
+  "es": "Añadir: %@",
+  "fr": "Ajouter : %@",
+  "de": "Hinzufügen: %@"
+ },
+ "Alcuni caratteri non si estraggono dal PDF": {
+  "en": "Some characters can't be extracted from the PDF",
+  "es": "Algunos caracteres no se extraen del PDF",
+  "fr": "Certains caractères ne s'extraient pas du PDF",
+  "de": "Einige Zeichen lassen sich nicht aus dem PDF extrahieren"
+ },
+ "Altre azioni": {
+  "en": "More Actions",
+  "es": "Más acciones",
+  "fr": "Autres actions",
+  "de": "Weitere Aktionen"
+ },
+ "Altri link": {
+  "en": "Other Links",
+  "es": "Otros enlaces",
+  "fr": "Autres liens",
+  "de": "Weitere Links"
+ },
+ "Ancora %d pagine: nascondi le voci meno utili": {
+  "en": "Still %d pages: hide the least useful entries",
+  "es": "Aún %d páginas: oculta las entradas menos útiles",
+  "fr": "Encore %d pages : masquez les entrées les moins utiles",
+  "de": "Immer noch %d Seiten: blende die unwichtigsten Einträge aus"
+ },
+ "Anno": {
+  "en": "Year",
+  "es": "Año",
+  "fr": "Année",
+  "de": "Jahr"
+ },
+ "Annulla": {
+  "en": "Undo",
+  "es": "Deshacer",
+  "fr": "Annuler",
+  "de": "Widerrufen"
+ },
+ "Annulla|rinuncia": {
+  "en": "Cancel",
+  "es": "Cancelar",
+  "fr": "Annuler",
+  "de": "Abbrechen"
+ },
+ "Apple Intelligence non è disponibile.": {
+  "en": "Apple Intelligence isn't available.",
+  "es": "Apple Intelligence no está disponible.",
+  "fr": "Apple Intelligence n'est pas disponible.",
+  "de": "Apple Intelligence ist nicht verfügbar."
+ },
+ "Apple Intelligence è disattivata nelle Impostazioni di Sistema.": {
+  "en": "Apple Intelligence is turned off in System Settings.",
+  "es": "Apple Intelligence está desactivado en Ajustes del Sistema.",
+  "fr": "Apple Intelligence est désactivé dans Réglages Système.",
+  "de": "Apple Intelligence ist in den Systemeinstellungen deaktiviert."
+ },
+ "Apri": {
+  "en": "Open",
+  "es": "Abrir",
+  "fr": "Ouvrir",
+  "de": "Öffnen"
+ },
+ "Ardesia": {
+  "en": "Slate",
+  "es": "Pizarra",
+  "fr": "Ardoise",
+  "de": "Schiefer"
+ },
+ "Ariosa": {
+  "en": "Airy",
+  "es": "Espaciosa",
+  "fr": "Aérée",
+  "de": "Luftig"
+ },
+ "Aumenta il corpo del testo o la densità, oppure aggiungi contenuto.": {
+  "en": "Increase the text size or density, or add content.",
+  "es": "Aumenta el tamaño del texto o la densidad, o añade contenido.",
+  "fr": "Augmentez la taille du texte ou la densité, ou ajoutez du contenu.",
+  "de": "Erhöhe Schriftgröße oder Dichte oder füge Inhalt hinzu."
+ },
+ "Avanzate": {
+  "en": "Advanced",
+  "es": "Avanzado",
+  "fr": "Avancé",
+  "de": "Erweitert"
+ },
+ "Barra": {
+  "en": "Bar",
+  "es": "Barra",
+  "fr": "Barre",
+  "de": "Balken"
+ },
+ "Barra laterale": {
+  "en": "Sidebar",
+  "es": "Barra lateral",
+  "fr": "Barre latérale",
+  "de": "Seitenleiste"
+ },
+ "Barra laterale per contatti, lingue e competenze; il contenuto principale resta prima nell'ordine di lettura.": {
+  "en": "Sidebar for contact details, languages and skills; the main content still comes first in reading order.",
+  "es": "Barra lateral para contacto, idiomas y competencias; el contenido principal sigue primero en el orden de lectura.",
+  "fr": "Barre latérale pour coordonnées, langues et compétences ; le contenu principal reste premier dans l'ordre de lecture.",
+  "de": "Seitenleiste für Kontakt, Sprachen und Kenntnisse; der Hauptinhalt bleibt in der Lesereihenfolge vorn."
+ },
+ "Barra laterale scura per contatti e competenze, contenuto principale chiaro e leggibile.": {
+  "en": "Dark sidebar for contact details and skills, light and readable main content.",
+  "es": "Barra lateral oscura para contacto y competencias, contenido principal claro y legible.",
+  "fr": "Barre latérale sombre pour coordonnées et compétences, contenu principal clair et lisible.",
+  "de": "Dunkle Seitenleiste für Kontakt und Kenntnisse, heller, gut lesbarer Hauptinhalt."
+ },
+ "Buono": {
+  "en": "Good",
+  "es": "Bueno",
+  "fr": "Bon",
+  "de": "Gut"
+ },
+ "CAP": {
+  "en": "Postal Code",
+  "es": "Código postal",
+  "fr": "Code postal",
+  "de": "PLZ"
+ },
+ "CSS applicato sopra al modello.": {
+  "en": "CSS applied on top of the template.",
+  "es": "CSS aplicado sobre la plantilla.",
+  "fr": "CSS appliqué par-dessus le modèle.",
+  "de": "CSS, das über die Vorlage gelegt wird."
+ },
+ "Canada": {
+  "en": "Canada",
+  "es": "Canadá",
+  "fr": "Canada",
+  "de": "Kanada"
+ },
+ "Caratteri": {
+  "en": "Fonts",
+  "es": "Tipografía",
+  "fr": "Polices",
+  "de": "Schriften"
+ },
+ "Caricamento della pagina non riuscito: %@": {
+  "en": "The page couldn't be loaded: %@",
+  "es": "No se pudo cargar la página: %@",
+  "fr": "Impossible de charger la page : %@",
+  "de": "Seite konnte nicht geladen werden: %@"
+ },
+ "Cartella dei CV": {
+  "en": "CV Folder",
+  "es": "Carpeta de CV",
+  "fr": "Dossier des CV",
+  "de": "Lebenslauf-Ordner"
+ },
+ "Centra sul viso": {
+  "en": "Center on Face",
+  "es": "Centrar en la cara",
+  "fr": "Centrer sur le visage",
+  "de": "Auf Gesicht zentrieren"
+ },
+ "Cerchio": {
+  "en": "Circle",
+  "es": "Círculo",
+  "fr": "Cercle",
+  "de": "Kreis"
+ },
+ "Certificazione": {
+  "en": "Certification",
+  "es": "Certificación",
+  "fr": "Certification",
+  "de": "Zertifikat"
+ },
+ "Certificazioni": {
+  "en": "Certifications",
+  "es": "Certificaciones",
+  "fr": "Certifications",
+  "de": "Zertifikate"
+ },
+ "Chiudi": {
+  "en": "Close",
+  "es": "Cerrar",
+  "fr": "Fermer",
+  "de": "Schließen"
+ },
+ "Ci sono più persone: in un CV la foto è solo tua.": {
+  "en": "There's more than one person: a CV photo should show only you.",
+  "es": "Hay varias personas: en un CV la foto es solo tuya.",
+  "fr": "Il y a plusieurs personnes : sur un CV, la photo ne montre que vous.",
+  "de": "Mehrere Personen: im Lebenslauf zeigt das Foto nur dich."
+ },
+ "Città": {
+  "en": "City",
+  "es": "Ciudad",
+  "fr": "Ville",
+  "de": "Stadt"
+ },
+ "Classico": {
+  "en": "Classic",
+  "es": "Clásico",
+  "fr": "Classique",
+  "de": "Klassisch"
+ },
+ "Codice": {
+  "en": "Code",
+  "es": "Código",
+  "fr": "Code",
+  "de": "Code"
+ },
+ "Codice o indirizzo di verifica": {
+  "en": "Credential ID or URL",
+  "es": "Código o enlace de verificación",
+  "fr": "Code ou lien de vérification",
+  "de": "Nachweis-ID oder -Link"
+ },
+ "Cognome": {
+  "en": "Last Name",
+  "es": "Apellidos",
+  "fr": "Nom",
+  "de": "Nachname"
+ },
+ "Colonne": {
+  "en": "Columns",
+  "es": "Columnas",
+  "fr": "Colonnes",
+  "de": "Spalten"
+ },
+ "Colori": {
+  "en": "Colors",
+  "es": "Colores",
+  "fr": "Couleurs",
+  "de": "Farben"
+ },
+ "Come il Mac (%@)": {
+  "en": "Same as Mac (%@)",
+  "es": "Como el Mac (%@)",
+  "fr": "Comme le Mac (%@)",
+  "de": "Wie der Mac (%@)"
+ },
+ "Come il modello": {
+  "en": "Same as Template",
+  "es": "Como la plantilla",
+  "fr": "Comme le modèle",
+  "de": "Wie die Vorlage"
+ },
+ "Come il tema": {
+  "en": "Same as Template",
+  "es": "Como la plantilla",
+  "fr": "Comme le modèle",
+  "de": "Wie die Vorlage"
+ },
+ "Come lo legge un ATS": {
+  "en": "How an ATS Reads It",
+  "es": "Cómo lo lee un ATS",
+  "fr": "Comment un ATS le lit",
+  "de": "So liest es ein ATS"
+ },
+ "Compatta": {
+  "en": "Compact",
+  "es": "Compacta",
+  "fr": "Compacte",
+  "de": "Kompakt"
+ },
+ "Compatto, adatto a profili informatici: competenze e progetti in evidenza, molto contenuto per pagina.": {
+  "en": "Compact, suited to IT profiles: skills and projects up front, lots of content per page.",
+  "es": "Compacto, ideal para perfiles informáticos: competencias y proyectos destacados, mucho contenido por página.",
+  "fr": "Compact, adapté aux profils informatiques : compétences et projets en avant, beaucoup de contenu par page.",
+  "de": "Kompakt, passend für IT-Profile: Kenntnisse und Projekte im Vordergrund, viel Inhalt pro Seite."
+ },
+ "Competenze": {
+  "en": "Skills",
+  "es": "Competencias",
+  "fr": "Compétences",
+  "de": "Kenntnisse"
+ },
+ "Completezza": {
+  "en": "Completeness",
+  "es": "Integridad",
+  "fr": "Complétude",
+  "de": "Vollständigkeit"
+ },
+ "Con due colonne alcuni ATS mescolano i blocchi. Per i portali usa «PDF per ATS».": {
+  "en": "With two columns some ATS mix up the blocks. For job portals use “PDF for ATS”.",
+  "es": "Con dos columnas algunos ATS mezclan los bloques. Para los portales usa «PDF para ATS».",
+  "fr": "Avec deux colonnes, certains ATS mélangent les blocs. Pour les portails, utilisez « PDF pour ATS ».",
+  "de": "Bei zwei Spalten vermischen manche ATS die Blöcke. Für Jobportale „PDF für ATS“ verwenden."
+ },
+ "Con poca esperienza una pagina basta: nascondi le voci meno utili o adatta il CV a una pagina.": {
+  "en": "With little experience one page is enough: hide the least useful entries or fit the CV to one page.",
+  "es": "Con poca experiencia basta una página: oculta las entradas menos útiles o ajusta el CV a una página.",
+  "fr": "Avec peu d'expérience, une page suffit : masquez les éléments les moins utiles ou ajustez le CV à une page.",
+  "de": "Mit wenig Erfahrung reicht eine Seite: Blenden Sie die unwichtigsten Einträge aus oder passen Sie den Lebenslauf an eine Seite an."
+ },
+ "Conferma": {
+  "en": "Confirm",
+  "es": "Confirmar",
+  "fr": "Confirmer",
+  "de": "Bestätigen"
+ },
+ "Consenso": {
+  "en": "Consent",
+  "es": "Consentimiento",
+  "fr": "Consentement",
+  "de": "Einwilligung"
+ },
+ "Consenso al trattamento dei dati": {
+  "en": "Data Processing Consent",
+  "es": "Consentimiento de tratamiento de datos",
+  "fr": "Consentement au traitement des données",
+  "de": "Einwilligung zur Datenverarbeitung"
+ },
+ "Contatti": {
+  "en": "Contact",
+  "es": "Contacto",
+  "fr": "Coordonnées",
+  "de": "Kontakt"
+ },
+ "Contatti: «%@» non riconosciuto": {
+  "en": "Contact: “%@” not recognized",
+  "es": "Contacto: «%@» no reconocido",
+  "fr": "Contact : « %@ » non reconnu",
+  "de": "Kontakt: „%@“ nicht erkannt"
+ },
+ "Contenuto": {
+  "en": "Content",
+  "es": "Contenido",
+  "fr": "Contenu",
+  "de": "Inhalt"
+ },
+ "Contrasto %.1f:1, ne serve almeno 3:1 per titoli e icone.": {
+  "en": "Contrast %.1f:1; headings and icons need at least 3:1.",
+  "es": "Contraste %.1f:1; títulos e iconos necesitan al menos 3:1.",
+  "fr": "Contraste %.1f:1 ; titres et icônes demandent au moins 3:1.",
+  "de": "Kontrast %.1f:1; Überschriften und Symbole brauchen mindestens 3:1."
+ },
+ "Contrasto %.1f:1, ne serve almeno 4,5:1.": {
+  "en": "Contrast %.1f:1; at least 4.5:1 is needed.",
+  "es": "Contraste %.1f:1; se necesita al menos 4,5:1.",
+  "fr": "Contraste %.1f:1 ; il faut au moins 4,5:1.",
+  "de": "Kontrast %.1f:1; mindestens 4,5:1 nötig."
+ },
+ "Controlla come un ATS legge il PDF, cosa manca, l'impaginazione e le consuetudini del paese.": {
+  "en": "Checks how an ATS reads the PDF, what's missing, the layout and the country's conventions.",
+  "es": "Comprueba cómo lee un ATS el PDF, qué falta, la maquetación y las costumbres del país.",
+  "fr": "Vérifie comment un ATS lit le PDF, ce qui manque, la mise en page et les usages du pays.",
+  "de": "Prüft, wie ein ATS das PDF liest, was fehlt, das Layout und die Gepflogenheiten des Landes."
+ },
+ "Copia": {
+  "en": "Copy",
+  "es": "Copiar",
+  "fr": "Copier",
+  "de": "Kopieren"
+ },
+ "Corpo del testo": {
+  "en": "Text Size",
+  "es": "Tamaño del texto",
+  "fr": "Taille du texte",
+  "de": "Schriftgröße"
+ },
+ "Correggi": {
+  "en": "Fix",
+  "es": "Corregir",
+  "fr": "Corriger",
+  "de": "Beheben"
+ },
+ "Correggi automaticamente (si può annullare)": {
+  "en": "Fix automatically (can be undone)",
+  "es": "Corregir automáticamente (se puede deshacer)",
+  "fr": "Corriger automatiquement (annulable)",
+  "de": "Automatisch beheben (kann widerrufen werden)"
+ },
+ "Corsi": {
+  "en": "Courses",
+  "es": "Cursos",
+  "fr": "Cours",
+  "de": "Kurse"
+ },
+ "Corsivo": {
+  "en": "Italic",
+  "es": "Cursiva",
+  "fr": "Italique",
+  "de": "Kursiv"
+ },
+ "Corso": {
+  "en": "Course",
+  "es": "Curso",
+  "fr": "Cours",
+  "de": "Kurs"
+ },
+ "Crea": {
+  "en": "Create",
+  "es": "Crear",
+  "fr": "Créer",
+  "de": "Erstellen"
+ },
+ "Da migliorare": {
+  "en": "Needs Work",
+  "es": "Mejorable",
+  "fr": "À améliorer",
+  "de": "Verbesserungswürdig"
+ },
+ "Da rivedere": {
+  "en": "Needs Revision",
+  "es": "Por revisar",
+  "fr": "À revoir",
+  "de": "Überarbeiten"
+ },
+ "Da verificare": {
+  "en": "To Check",
+  "es": "Por revisar",
+  "fr": "À vérifier",
+  "de": "Zu prüfen"
+ },
+ "Da verificare: letto dal file in modo non certo": {
+  "en": "To check: not read reliably from the file",
+  "es": "Por revisar: no se leyó con seguridad del archivo",
+  "fr": "À vérifier : lu de façon incertaine dans le fichier",
+  "de": "Zu prüfen: aus der Datei nicht sicher gelesen"
+ },
+ "Dal PDF non si estrae testo": {
+  "en": "No text can be extracted from the PDF",
+  "es": "No se extrae texto del PDF",
+  "fr": "Aucun texte ne s'extrait du PDF",
+  "de": "Aus dem PDF lässt sich kein Text extrahieren"
+ },
+ "Data": {
+  "en": "Date",
+  "es": "Fecha",
+  "fr": "Date",
+  "de": "Datum"
+ },
+ "Data d'inizio nel futuro": {
+  "en": "Start date in the future",
+  "es": "Fecha de inicio en el futuro",
+  "fr": "Date de début dans le futur",
+  "de": "Beginn liegt in der Zukunft"
+ },
+ "Data di nascita": {
+  "en": "Date of Birth",
+  "es": "Fecha de nacimiento",
+  "fr": "Date de naissance",
+  "de": "Geburtsdatum"
+ },
+ "Date": {
+  "en": "Dates",
+  "es": "Fechas",
+  "fr": "Dates",
+  "de": "Daten"
+ },
+ "Datore di lavoro": {
+  "en": "Employer",
+  "es": "Empresa",
+  "fr": "Employeur",
+  "de": "Arbeitgeber"
+ },
+ "Decorazione dei titoli": {
+  "en": "Heading Decoration",
+  "es": "Decoración de títulos",
+  "fr": "Décoration des titres",
+  "de": "Überschriftenschmuck"
+ },
+ "Densità": {
+  "en": "Density",
+  "es": "Densidad",
+  "fr": "Densité",
+  "de": "Dichte"
+ },
+ "Descrizione": {
+  "en": "Description",
+  "es": "Descripción",
+  "fr": "Description",
+  "de": "Beschreibung"
+ },
+ "Destra": {
+  "en": "Right",
+  "es": "Derecha",
+  "fr": "Droite",
+  "de": "Rechts"
+ },
+ "Di solito è un indirizzo web lungo: accorcialo.": {
+  "en": "It's usually a long web address: shorten it.",
+  "es": "Suele ser una dirección web larga: acórtala.",
+  "fr": "C'est souvent une longue adresse web : raccourcissez-la.",
+  "de": "Meist ist es eine lange Webadresse: kürze sie."
+ },
+ "Dimensione": {
+  "en": "Size",
+  "es": "Tamaño",
+  "fr": "Taille",
+  "de": "Größe"
+ },
+ "Dimensione della foto": {
+  "en": "Photo Size",
+  "es": "Tamaño de la foto",
+  "fr": "Taille de la photo",
+  "de": "Fotogröße"
+ },
+ "Dimensione reale": {
+  "en": "Actual Size",
+  "es": "Tamaño real",
+  "fr": "Taille réelle",
+  "de": "Originalgröße"
+ },
+ "Disponibile a trasferte": {
+  "en": "Willing to Travel",
+  "es": "Disponibilidad para viajar",
+  "fr": "Mobilité géographique",
+  "de": "Reisebereitschaft"
+ },
+ "Disponibile su questo Mac": {
+  "en": "Available on this Mac",
+  "es": "Disponible en este Mac",
+  "fr": "Disponible sur ce Mac",
+  "de": "Auf diesem Mac verfügbar"
+ },
+ "Disposizione": {
+  "en": "Arrangement",
+  "es": "Disposición",
+  "fr": "Disposition",
+  "de": "Anordnung"
+ },
+ "Dividilo in due o accorcialo: sotto le 25 parole si legge al volo.": {
+  "en": "Split or shorten it: under 25 words it reads at a glance.",
+  "es": "Divídelo o acórtalo: con menos de 25 palabras se lee de un vistazo.",
+  "fr": "Coupez-la ou raccourcissez-la : sous 25 mots, elle se lit d'un coup d'œil.",
+  "de": "Teile oder kürze ihn: unter 25 Wörtern liest er sich auf einen Blick."
+ },
+ "Documento": {
+  "en": "Document",
+  "es": "Documento",
+  "fr": "Document",
+  "de": "Dokument"
+ },
+ "Due colonne": {
+  "en": "Two Columns",
+  "es": "Dos columnas",
+  "fr": "Deux colonnes",
+  "de": "Zweispaltig"
+ },
+ "Due colonne espressive: nome grande, foto ovale, titoli con pennellata.": {
+  "en": "Two expressive columns: large name, oval photo, brushstroke headings.",
+  "es": "Dos columnas expresivas: nombre grande, foto ovalada, títulos con pincelada.",
+  "fr": "Deux colonnes expressives : grand nom, photo ovale, titres au coup de pinceau.",
+  "de": "Zwei ausdrucksstarke Spalten: großer Name, ovales Foto, Überschriften mit Pinselstrich."
+ },
+ "Duplica": {
+  "en": "Duplicate",
+  "es": "Duplicar",
+  "fr": "Dupliquer",
+  "de": "Duplizieren"
+ },
+ "Durata in ore": {
+  "en": "Duration in Hours",
+  "es": "Duración en horas",
+  "fr": "Durée en heures",
+  "de": "Dauer in Stunden"
+ },
+ "Elegante": {
+  "en": "Elegant",
+  "es": "Elegante",
+  "fr": "Élégant",
+  "de": "Elegant"
+ },
+ "Ente": {
+  "en": "Issuer",
+  "es": "Entidad",
+  "fr": "Organisme",
+  "de": "Aussteller"
+ },
+ "Errore": {
+  "en": "Error",
+  "es": "Error",
+  "fr": "Erreur",
+  "de": "Fehler"
+ },
+ "Errore di impaginazione: %@": {
+  "en": "Layout error: %@",
+  "es": "Error de maquetación: %@",
+  "fr": "Erreur de mise en page : %@",
+  "de": "Layoutfehler: %@"
+ },
+ "Esame": {
+  "en": "Review",
+  "es": "Revisión",
+  "fr": "Analyse",
+  "de": "Prüfung"
+ },
+ "Esame del CV": {
+  "en": "CV Review",
+  "es": "Revisión del CV",
+  "fr": "Analyse du CV",
+  "de": "Lebenslauf-Prüfung"
+ },
+ "Esame in corso…": {
+  "en": "Reviewing…",
+  "es": "Revisando…",
+  "fr": "Analyse en cours…",
+  "de": "Wird geprüft …"
+ },
+ "Esame non riuscito: %@": {
+  "en": "The review failed: %@",
+  "es": "No se pudo revisar: %@",
+  "fr": "L'analyse a échoué : %@",
+  "de": "Prüfung fehlgeschlagen: %@"
+ },
+ "Esamina di nuovo": {
+  "en": "Review Again",
+  "es": "Revisar de nuevo",
+  "fr": "Analyser à nouveau",
+  "de": "Erneut prüfen"
+ },
+ "Esamina il CV": {
+  "en": "Review CV",
+  "es": "Revisar el CV",
+  "fr": "Analyser le CV",
+  "de": "Lebenslauf prüfen"
+ },
+ "Esamina il CV come un selezionatore e un ATS": {
+  "en": "Review the CV as a recruiter and an ATS would",
+  "es": "Revisa el CV como un reclutador y un ATS",
+  "fr": "Analysez le CV comme un recruteur et un ATS",
+  "de": "Prüfe den Lebenslauf wie ein Recruiter und ein ATS"
+ },
+ "Esperienza": {
+  "en": "Experience",
+  "es": "Experiencia",
+  "fr": "Expérience",
+  "de": "Erfahrung"
+ },
+ "Esperienze lavorative": {
+  "en": "Work Experience",
+  "es": "Experiencia laboral",
+  "fr": "Expérience professionnelle",
+  "de": "Berufserfahrung"
+ },
+ "Esporta": {
+  "en": "Export",
+  "es": "Exportar",
+  "fr": "Exporter",
+  "de": "Exportieren"
+ },
+ "Esporta PDF…": {
+  "en": "Export PDF…",
+  "es": "Exportar PDF…",
+  "fr": "Exporter en PDF…",
+  "de": "PDF exportieren …"
+ },
+ "Esporta in PDF (tieni premuto per gli altri formati)": {
+  "en": "Export as PDF (hold for other formats)",
+  "es": "Exportar a PDF (mantén pulsado para otros formatos)",
+  "fr": "Exporter en PDF (maintenez pour les autres formats)",
+  "de": "Als PDF exportieren (gedrückt halten für andere Formate)"
+ },
+ "Esportato: %@": {
+  "en": "Exported: %@",
+  "es": "Exportado: %@",
+  "fr": "Exporté : %@",
+  "de": "Exportiert: %@"
+ },
+ "Esportazione PDF non riuscita: %@": {
+  "en": "PDF export failed: %@",
+  "es": "No se pudo exportar el PDF: %@",
+  "fr": "Échec de l'exportation PDF : %@",
+  "de": "PDF-Export fehlgeschlagen: %@"
+ },
+ "Esportazione non riuscita: %@": {
+  "en": "Export failed: %@",
+  "es": "No se pudo exportar: %@",
+  "fr": "Échec de l'exportation : %@",
+  "de": "Export fehlgeschlagen: %@"
+ },
+ "Etichetta": {
+  "en": "Label",
+  "es": "Etiqueta",
+  "fr": "Libellé",
+  "de": "Bezeichnung"
+ },
+ "Europa (Europass)": {
+  "en": "Europe (Europass)",
+  "es": "Europa (Europass)",
+  "fr": "Europe (Europass)",
+  "de": "Europa (Europass)"
+ },
+ "Fascia": {
+  "en": "Band",
+  "es": "Franja",
+  "fr": "Bandeau",
+  "de": "Band"
+ },
+ "Fatto": {
+  "en": "Done",
+  "es": "Listo",
+  "fr": "Terminé",
+  "de": "Fertig"
+ },
+ "Filetto": {
+  "en": "Rule",
+  "es": "Filete",
+  "fr": "Filet",
+  "de": "Linie"
+ },
+ "Fine": {
+  "en": "End",
+  "es": "Fin",
+  "fr": "Fin",
+  "de": "Ende"
+ },
+ "Forma": {
+  "en": "Shape",
+  "es": "Forma",
+  "fr": "Forme",
+  "de": "Form"
+ },
+ "Formato": {
+  "en": "Page Size",
+  "es": "Formato",
+  "fr": "Format",
+  "de": "Format"
+ },
+ "Formato delle date": {
+  "en": "Date Format",
+  "es": "Formato de fecha",
+  "fr": "Format des dates",
+  "de": "Datumsformat"
+ },
+ "Formazione": {
+  "en": "Education",
+  "es": "Formación",
+  "fr": "Formation",
+  "de": "Ausbildung"
+ },
+ "Formula debole: «%@»": {
+  "en": "Weak phrasing: “%@”",
+  "es": "Expresión débil: «%@»",
+  "fr": "Formulation faible : « %@ »",
+  "de": "Schwache Formulierung: „%@“"
+ },
+ "Foto": {
+  "en": "Photo",
+  "es": "Foto",
+  "fr": "Photo",
+  "de": "Foto"
+ },
+ "Foto ammessa": {
+  "en": "Photo optional",
+  "es": "Foto opcional",
+  "fr": "Photo facultative",
+  "de": "Foto optional"
+ },
+ "Foto consigliata": {
+  "en": "Photo recommended",
+  "es": "Foto recomendada",
+  "fr": "Photo conseillée",
+  "de": "Foto empfohlen"
+ },
+ "Foto rimossa": {
+  "en": "Photo removed",
+  "es": "Foto eliminada",
+  "fr": "Photo supprimée",
+  "de": "Foto entfernt"
+ },
+ "Fra 40 e 80 parole è la misura giusta.": {
+  "en": "40 to 80 words is the right length.",
+  "es": "Entre 40 y 80 palabras es la medida justa.",
+  "fr": "Entre 40 et 80 mots, c'est la bonne longueur.",
+  "de": "40 bis 80 Wörter sind die richtige Länge."
+ },
+ "Francia": {
+  "en": "France",
+  "es": "Francia",
+  "fr": "France",
+  "de": "Frankreich"
+ },
+ "Freelance": {
+  "en": "Freelance",
+  "es": "Autónomo",
+  "fr": "Indépendant",
+  "de": "Freiberuflich"
+ },
+ "Generali": {
+  "en": "General",
+  "es": "General",
+  "fr": "Général",
+  "de": "Allgemein"
+ },
+ "Germania": {
+  "en": "Germany",
+  "es": "Alemania",
+  "fr": "Allemagne",
+  "de": "Deutschland"
+ },
+ "Giorno": {
+  "en": "Day",
+  "es": "Día",
+  "fr": "Jour",
+  "de": "Tag"
+ },
+ "Gli ATS cercano parole chiave: le competenze sono il primo posto dove le trovano.": {
+  "en": "ATS look for keywords: skills are the first place they find them.",
+  "es": "Los ATS buscan palabras clave: las competencias son el primer sitio donde las encuentran.",
+  "fr": "Les ATS cherchent des mots-clés : les compétences sont le premier endroit où ils les trouvent.",
+  "de": "ATS suchen nach Schlüsselwörtern: die Kenntnisse sind der erste Ort, an dem sie sie finden."
+ },
+ "Gli ATS riconoscono meglio «%@».": {
+  "en": "ATS recognize “%@” more reliably.",
+  "es": "Los ATS reconocen mejor «%@».",
+  "fr": "Les ATS reconnaissent mieux « %@ ».",
+  "de": "ATS erkennen „%@“ zuverlässiger."
+ },
+ "Grassetto": {
+  "en": "Bold",
+  "es": "Negrita",
+  "fr": "Gras",
+  "de": "Fett"
+ },
+ "Gruppo": {
+  "en": "Group",
+  "es": "Grupo",
+  "fr": "Groupe",
+  "de": "Gruppe"
+ },
+ "I menu File, Modifica e Finestra cambiano lingua al prossimo avvio.": {
+  "en": "The File, Edit and Window menus change language the next time you open the app.",
+  "es": "Los menús Archivo, Edición y Ventana cambian de idioma la próxima vez que abras la app.",
+  "fr": "Les menus Fichier, Édition et Fenêtre changent de langue au prochain lancement.",
+  "de": "Die Menüs „Ablage“, „Bearbeiten“ und „Fenster“ wechseln beim nächsten Start die Sprache."
+ },
+ "I tuoi CV": {
+  "en": "Your CVs",
+  "es": "Tus CV",
+  "fr": "Vos CV",
+  "de": "Deine Lebensläufe"
+ },
+ "IA non disponibile per «%@»: lette con le sole regole": {
+  "en": "AI not available for “%@”: read with rules only",
+  "es": "IA no disponible para «%@»: leído solo con reglas",
+  "fr": "IA indisponible pour « %@ » : lu avec les seules règles",
+  "de": "KI für „%@“ nicht verfügbar: nur mit Regeln gelesen"
+ },
+ "Icone dei contatti": {
+  "en": "Contact Icons",
+  "es": "Iconos de contacto",
+  "fr": "Icônes des coordonnées",
+  "de": "Kontaktsymbole"
+ },
+ "Il CV rispetta tutte le regole controllate.": {
+  "en": "The CV meets every rule checked.",
+  "es": "El CV cumple todas las reglas revisadas.",
+  "fr": "Le CV respecte toutes les règles vérifiées.",
+  "de": "Der Lebenslauf erfüllt alle geprüften Regeln."
+ },
+ "Il CV si adatta da solo alle pagine scelte: testo, spazi, nome e foto": {
+  "en": "The CV fits itself to the chosen pages: text, spacing, name and photo",
+  "es": "El CV se ajusta solo a las páginas elegidas: texto, espacios, nombre y foto",
+  "fr": "Le CV s'ajuste tout seul aux pages choisies : texte, espaces, nom et photo",
+  "de": "Der Lebenslauf passt sich selbst an die gewählten Seiten an: Text, Abstände, Name und Foto"
+ },
+ "Il CV è cambiato dall'ultimo esame": {
+  "en": "The CV has changed since the last review",
+  "es": "El CV ha cambiado desde la última revisión",
+  "fr": "Le CV a changé depuis la dernière analyse",
+  "de": "Der Lebenslauf hat sich seit der letzten Prüfung geändert"
+ },
+ "Il colore d'accento è troppo chiaro": {
+  "en": "The accent color is too light",
+  "es": "El color de acento es demasiado claro",
+  "fr": "La couleur d'accent est trop claire",
+  "de": "Die Akzentfarbe ist zu hell"
+ },
+ "Il contenuto di «%@» si legge sotto un'altra sezione": {
+  "en": "The content of “%@” is read under another section",
+  "es": "El contenido de «%@» se lee bajo otra sección",
+  "fr": "Le contenu de « %@ » est lu sous une autre section",
+  "de": "Der Inhalt von „%@“ wird unter einem anderen Abschnitt gelesen"
+ },
+ "Il documento non si legge (%@).": {
+  "en": "The document can't be read (%@).",
+  "es": "No se puede leer el documento (%@).",
+  "fr": "Le document est illisible (%@).",
+  "de": "Das Dokument kann nicht gelesen werden (%@)."
+ },
+ "Il documento non si legge: %@": {
+  "en": "The document can't be read: %@",
+  "es": "No se puede leer el documento: %@",
+  "fr": "Le document est illisible : %@",
+  "de": "Das Dokument kann nicht gelesen werden: %@"
+ },
+ "Il documento è stato creato con una versione più recente (schema %d).": {
+  "en": "The document was created with a newer version (schema %d).",
+  "es": "El documento se creó con una versión más reciente (esquema %d).",
+  "fr": "Le document a été créé avec une version plus récente (schéma %d).",
+  "de": "Das Dokument wurde mit einer neueren Version erstellt (Schema %d)."
+ },
+ "Il file non si apre.": {
+  "en": "The file can't be opened.",
+  "es": "No se puede abrir el archivo.",
+  "fr": "Le fichier ne s'ouvre pas.",
+  "de": "Die Datei lässt sich nicht öffnen."
+ },
+ "Il formato «%@» non si può importare.": {
+  "en": "“%@” files can't be imported.",
+  "es": "Los archivos «%@» no se pueden importar.",
+  "fr": "Les fichiers « %@ » ne peuvent pas être importés.",
+  "de": "„%@“-Dateien können nicht importiert werden."
+ },
+ "Il formato «%@» non è supportato.": {
+  "en": "The “%@” format isn't supported.",
+  "es": "El formato «%@» no es compatible.",
+  "fr": "Le format « %@ » n'est pas pris en charge.",
+  "de": "Das Format „%@“ wird nicht unterstützt."
+ },
+ "Il mio CV": {
+  "en": "My CV",
+  "es": "Mi CV",
+  "fr": "Mon CV",
+  "de": "Mein Lebenslauf"
+ },
+ "Il modello di Apple Intelligence si sta ancora scaricando.": {
+  "en": "The Apple Intelligence model is still downloading.",
+  "es": "El modelo de Apple Intelligence aún se está descargando.",
+  "fr": "Le modèle Apple Intelligence est encore en cours de téléchargement.",
+  "de": "Das Apple Intelligence-Modell wird noch geladen."
+ },
+ "Il server non risponde": {
+  "en": "The server isn't responding",
+  "es": "El servidor no responde",
+  "fr": "Le serveur ne répond pas",
+  "de": "Der Server antwortet nicht"
+ },
+ "Il server risponde": {
+  "en": "The server is responding",
+  "es": "El servidor responde",
+  "fr": "Le serveur répond",
+  "de": "Der Server antwortet"
+ },
+ "Il telefono non si legge nel PDF": {
+  "en": "The phone number can't be read in the PDF",
+  "es": "El teléfono no se lee en el PDF",
+  "fr": "Le téléphone n'est pas lisible dans le PDF",
+  "de": "Die Telefonnummer ist im PDF nicht lesbar"
+ },
+ "Il testo si legge male sullo sfondo": {
+  "en": "The text is hard to read on the background",
+  "es": "El texto se lee mal sobre el fondo",
+  "fr": "Le texte se lit mal sur l'arrière-plan",
+  "de": "Der Text ist auf dem Hintergrund schlecht lesbar"
+ },
+ "Il titolo «%@» non si legge nel PDF": {
+  "en": "The heading “%@” can't be read in the PDF",
+  "es": "El título «%@» no se lee en el PDF",
+  "fr": "Le titre « %@ » n'est pas lisible dans le PDF",
+  "de": "Die Überschrift „%@“ ist im PDF nicht lesbar"
+ },
+ "Impaginazione": {
+  "en": "Layout",
+  "es": "Maquetación",
+  "fr": "Mise en page",
+  "de": "Layout"
+ },
+ "Impaginazione a colonne": {
+  "en": "Multi-column layout",
+  "es": "Maquetación en columnas",
+  "fr": "Mise en page en colonnes",
+  "de": "Mehrspaltiges Layout"
+ },
+ "Importa": {
+  "en": "Import",
+  "es": "Importar",
+  "fr": "Importer",
+  "de": "Importieren"
+ },
+ "Importa un CV": {
+  "en": "Import a CV",
+  "es": "Importar un CV",
+  "fr": "Importer un CV",
+  "de": "Lebenslauf importieren"
+ },
+ "Importato da «%@»": {
+  "en": "Imported from “%@”",
+  "es": "Importado de «%@»",
+  "fr": "Importé de « %@ »",
+  "de": "Importiert aus „%@“"
+ },
+ "Importa…": {
+  "en": "Import…",
+  "es": "Importar…",
+  "fr": "Importer…",
+  "de": "Importieren …"
+ },
+ "Impossibile leggere l'immagine.": {
+  "en": "The image can't be read.",
+  "es": "No se puede leer la imagen.",
+  "fr": "Impossible de lire l'image.",
+  "de": "Das Bild kann nicht gelesen werden."
+ },
+ "In Italia quasi tutti i selezionatori lo chiedono in fondo al CV.": {
+  "en": "In Italy almost every recruiter expects it at the bottom of the CV.",
+  "es": "En Italia casi todos los reclutadores lo piden al final del CV.",
+  "fr": "En Italie, presque tous les recruteurs le demandent en bas du CV.",
+  "de": "In Italien erwarten fast alle Recruiter sie am Ende des Lebenslaufs."
+ },
+ "In corso": {
+  "en": "Ongoing",
+  "es": "En curso",
+  "fr": "En cours",
+  "de": "Laufend"
+ },
+ "Indica almeno la città": {
+  "en": "At least add your city",
+  "es": "Indica al menos la ciudad",
+  "fr": "Indiquez au moins la ville",
+  "de": "Gib mindestens die Stadt an"
+ },
+ "Indica le lingue che conosci": {
+  "en": "List the languages you speak",
+  "es": "Indica los idiomas que conoces",
+  "fr": "Indiquez les langues que vous parlez",
+  "de": "Gib an, welche Sprachen du sprichst"
+ },
+ "Indirizzo": {
+  "en": "Address",
+  "es": "Dirección",
+  "fr": "Adresse",
+  "de": "Adresse"
+ },
+ "Indirizzo di studio": {
+  "en": "Field of Study",
+  "es": "Especialidad",
+  "fr": "Spécialité",
+  "de": "Fachrichtung"
+ },
+ "Informazioni": {
+  "en": "About",
+  "es": "Información",
+  "fr": "À propos",
+  "de": "Info"
+ },
+ "Ingrandimento": {
+  "en": "Zoom",
+  "es": "Zoom",
+  "fr": "Zoom",
+  "de": "Zoom"
+ },
+ "Ingrandisci": {
+  "en": "Zoom In",
+  "es": "Ampliar",
+  "fr": "Zoom avant",
+  "de": "Vergrößern"
+ },
+ "Inizio": {
+  "en": "Start",
+  "es": "Inicio",
+  "fr": "Début",
+  "de": "Beginn"
+ },
+ "Inquadra il viso al centro della cornice": {
+  "en": "Center the face in the frame",
+  "es": "Centra la cara en el marco",
+  "fr": "Centre le visage dans le cadre",
+  "de": "Zentriert das Gesicht im Rahmen"
+ },
+ "Inquadratura": {
+  "en": "Framing",
+  "es": "Encuadre",
+  "fr": "Cadrage",
+  "de": "Ausschnitt"
+ },
+ "Intelligenza artificiale": {
+  "en": "Artificial Intelligence",
+  "es": "Inteligencia artificial",
+  "fr": "Intelligence artificielle",
+  "de": "Künstliche Intelligenz"
+ },
+ "Interesse": {
+  "en": "Interest",
+  "es": "Interés",
+  "fr": "Centre d'intérêt",
+  "de": "Interesse"
+ },
+ "Interessi": {
+  "en": "Interests",
+  "es": "Intereses",
+  "fr": "Centres d'intérêt",
+  "de": "Interessen"
+ },
+ "Intestazione": {
+  "en": "Header",
+  "es": "Encabezado",
+  "fr": "En-tête",
+  "de": "Kopfzeile"
+ },
+ "Intestazione su una fascia di colore a tutta larghezza, testo su una colonna: deciso ma ordinato.": {
+  "en": "Header on a full-width color band, text in one column: bold but tidy.",
+  "es": "Encabezado sobre una franja de color a todo el ancho, texto en una columna: decidido pero ordenado.",
+  "fr": "En-tête sur un bandeau de couleur pleine largeur, texte sur une colonne : affirmé mais ordonné.",
+  "de": "Kopfzeile auf einem farbigen Band über die ganze Breite, Text einspaltig: markant, aber aufgeräumt."
+ },
+ "Irlanda": {
+  "en": "Ireland",
+  "es": "Irlanda",
+  "fr": "Irlande",
+  "de": "Irland"
+ },
+ "Ispettore": {
+  "en": "Inspector",
+  "es": "Inspector",
+  "fr": "Inspecteur",
+  "de": "Informationen"
+ },
+ "Istituto": {
+  "en": "Institution",
+  "es": "Centro",
+  "fr": "Établissement",
+  "de": "Einrichtung"
+ },
+ "Italia": {
+  "en": "Italy",
+  "es": "Italia",
+  "fr": "Italie",
+  "de": "Italien"
+ },
+ "L'IA locale ha risposto con un errore: %@": {
+  "en": "The local AI returned an error: %@",
+  "es": "La IA local respondió con un error: %@",
+  "fr": "L'IA locale a renvoyé une erreur : %@",
+  "de": "Die lokale KI hat einen Fehler gemeldet: %@"
+ },
+ "L'IA locale non risponde.": {
+  "en": "The local AI isn't responding.",
+  "es": "La IA local no responde.",
+  "fr": "L'IA locale ne répond pas.",
+  "de": "Die lokale KI antwortet nicht."
+ },
+ "L'email non si legge nel PDF": {
+  "en": "The email can't be read in the PDF",
+  "es": "El correo no se lee en el PDF",
+  "fr": "L'e-mail n'est pas lisible dans le PDF",
+  "de": "Die E-Mail ist im PDF nicht lesbar"
+ },
+ "L'email non è valida": {
+  "en": "The email isn't valid",
+  "es": "El correo no es válido",
+  "fr": "L'e-mail n'est pas valide",
+  "de": "Die E-Mail ist ungültig"
+ },
+ "L'email sembra poco professionale": {
+  "en": "The email looks unprofessional",
+  "es": "El correo parece poco profesional",
+  "fr": "L'e-mail semble peu professionnelle",
+  "de": "Die E-Mail wirkt unprofessionell"
+ },
+ "L'intestazione occupa quasi un terzo della pagina": {
+  "en": "The header takes up almost a third of the page",
+  "es": "El encabezado ocupa casi un tercio de la página",
+  "fr": "L'en-tête occupe presque un tiers de la page",
+  "de": "Die Kopfzeile nimmt fast ein Drittel der Seite ein"
+ },
+ "L'ultima pagina è quasi vuota": {
+  "en": "The last page is almost empty",
+  "es": "La última página está casi vacía",
+  "fr": "La dernière page est presque vide",
+  "de": "Die letzte Seite ist fast leer"
+ },
+ "La fine viene prima dell'inizio": {
+  "en": "The end date is before the start date",
+  "es": "La fecha de fin es anterior a la de inicio",
+  "fr": "La fin précède le début",
+  "de": "Das Ende liegt vor dem Beginn"
+ },
+ "La foto è troppo grande per la pagina": {
+  "en": "The photo is too large for the page",
+  "es": "La foto es demasiado grande para la página",
+  "fr": "La photo est trop grande pour la page",
+  "de": "Das Foto ist zu groß für die Seite"
+ },
+ "La lingua di titoli, date ed etichette nel PDF": {
+  "en": "The language of headings, dates and labels in the PDF",
+  "es": "El idioma de títulos, fechas y etiquetas en el PDF",
+  "fr": "La langue des titres, dates et libellés du PDF",
+  "de": "Die Sprache von Überschriften, Daten und Beschriftungen im PDF"
+ },
+ "Lascia una stella su GitHub": {
+  "en": "Star on GitHub",
+  "es": "Dar una estrella en GitHub",
+  "fr": "Mettre une étoile sur GitHub",
+  "de": "Auf GitHub einen Stern geben"
+ },
+ "Laterale": {
+  "en": "Side",
+  "es": "Lateral",
+  "fr": "Latérale",
+  "de": "Seitlich"
+ },
+ "Lato della barra": {
+  "en": "Sidebar Side",
+  "es": "Lado de la barra",
+  "fr": "Côté de la barre",
+  "de": "Seite der Leiste"
+ },
+ "Le consuetudini del paese a cui mandi il CV: l'esame ne tiene conto": {
+  "en": "The conventions of the country you're applying to: the review takes them into account",
+  "es": "Las costumbres del país al que envías el CV: la revisión las tiene en cuenta",
+  "fr": "Les usages du pays où vous postulez : l'analyse en tient compte",
+  "de": "Die Gepflogenheiten des Landes, in dem du dich bewirbst: die Prüfung berücksichtigt sie"
+ },
+ "Le due colonne hanno altezze molto diverse": {
+  "en": "The two columns have very different heights",
+  "es": "Las dos columnas tienen alturas muy distintas",
+  "fr": "Les deux colonnes ont des hauteurs très différentes",
+  "de": "Die beiden Spalten sind sehr unterschiedlich hoch"
+ },
+ "Le regole del paese a cui mandi il CV": {
+  "en": "The rules of the country you're applying to",
+  "es": "Las reglas del país al que envías el CV",
+  "fr": "Les règles du pays où vous postulez",
+  "de": "Die Regeln des Landes, in dem du dich bewirbst"
+ },
+ "Lettura": {
+  "en": "Reading",
+  "es": "Lectura",
+  "fr": "Lecture",
+  "de": "Lesen"
+ },
+ "Lettura ATS": {
+  "en": "ATS Readability",
+  "es": "Lectura ATS",
+  "fr": "Lecture ATS",
+  "de": "ATS-Lesbarkeit"
+ },
+ "Libere": {
+  "en": "Free",
+  "es": "Libres",
+  "fr": "Libres",
+  "de": "Frei"
+ },
+ "Libero e open source, con licenza MIT.": {
+  "en": "Free and open source, MIT licensed.",
+  "es": "Libre y de código abierto, con licencia MIT.",
+  "fr": "Libre et open source, sous licence MIT.",
+  "de": "Frei und Open Source, MIT-Lizenz."
+ },
+ "Lingua": {
+  "en": "Language",
+  "es": "Idioma",
+  "fr": "Langue",
+  "de": "Sprache"
+ },
+ "Lingua del CV": {
+  "en": "CV Language",
+  "es": "Idioma del CV",
+  "fr": "Langue du CV",
+  "de": "Sprache des Lebenslaufs"
+ },
+ "Lingua dell'app": {
+  "en": "App Language",
+  "es": "Idioma de la app",
+  "fr": "Langue de l'app",
+  "de": "App-Sprache"
+ },
+ "Lingue": {
+  "en": "Languages",
+  "es": "Idiomas",
+  "fr": "Langues",
+  "de": "Sprachen"
+ },
+ "Link": {
+  "en": "Link",
+  "es": "Enlace",
+  "fr": "Lien",
+  "de": "Link"
+ },
+ "Livello": {
+  "en": "Level",
+  "es": "Nivel",
+  "fr": "Niveau",
+  "de": "Niveau"
+ },
+ "Madrelingua": {
+  "en": "Native",
+  "es": "Nativo",
+  "fr": "Langue maternelle",
+  "de": "Muttersprache"
+ },
+ "Maiuscoletto": {
+  "en": "Small Caps",
+  "es": "Versalitas",
+  "fr": "Petites capitales",
+  "de": "Kapitälchen"
+ },
+ "Maiuscolo": {
+  "en": "Uppercase",
+  "es": "Mayúsculas",
+  "fr": "Majuscules",
+  "de": "Großbuchstaben"
+ },
+ "Manca il consenso al trattamento dei dati": {
+  "en": "The data processing consent is missing",
+  "es": "Falta el consentimiento de tratamiento de datos",
+  "fr": "Le consentement au traitement des données manque",
+  "de": "Die Einwilligung zur Datenverarbeitung fehlt"
+ },
+ "Manca il numero di telefono": {
+  "en": "The phone number is missing",
+  "es": "Falta el teléfono",
+  "fr": "Le numéro de téléphone manque",
+  "de": "Die Telefonnummer fehlt"
+ },
+ "Manca il profilo": {
+  "en": "The profile is missing",
+  "es": "Falta el perfil",
+  "fr": "Le profil manque",
+  "de": "Das Profil fehlt"
+ },
+ "Manca l'email": {
+  "en": "The email is missing",
+  "es": "Falta el correo",
+  "fr": "L'e-mail manque",
+  "de": "Die E-Mail fehlt"
+ },
+ "Manca nome o cognome": {
+  "en": "First or last name is missing",
+  "es": "Falta el nombre o los apellidos",
+  "fr": "Le prénom ou le nom manque",
+  "de": "Vor- oder Nachname fehlt"
+ },
+ "Mancano esperienze e formazione": {
+  "en": "Experience and education are missing",
+  "es": "Faltan experiencia y formación",
+  "fr": "Expérience et formation manquent",
+  "de": "Erfahrung und Ausbildung fehlen"
+ },
+ "Mancano le competenze": {
+  "en": "Skills are missing",
+  "es": "Faltan las competencias",
+  "fr": "Les compétences manquent",
+  "de": "Kenntnisse fehlen"
+ },
+ "Margini": {
+  "en": "Margins",
+  "es": "Márgenes",
+  "fr": "Marges",
+  "de": "Ränder"
+ },
+ "Marzo 2025": {
+  "en": "March 2025",
+  "es": "Marzo 2025",
+  "fr": "Mars 2025",
+  "de": "März 2025"
+ },
+ "Meglio nome.cognome@…: è la prima cosa che legge chi seleziona.": {
+  "en": "Better firstname.lastname@…: it's the first thing a recruiter reads.",
+  "es": "Mejor nombre.apellido@…: es lo primero que lee quien selecciona.",
+  "fr": "Mieux vaut prenom.nom@… : c'est la première chose que lit le recruteur.",
+  "de": "Besser vorname.nachname@…: das liest ein Recruiter zuerst."
+ },
+ "Meglio un verbo d'azione: «ho sviluppato», «ho ridotto», «ho coordinato».": {
+  "en": "Use an action verb instead: “developed”, “reduced”, “led”.",
+  "es": "Mejor un verbo de acción: «desarrollé», «reduje», «coordiné».",
+  "fr": "Préférez un verbe d'action : « développé », « réduit », « coordonné ».",
+  "de": "Besser ein aktives Verb: „entwickelt“, „reduziert“, „koordiniert“."
+ },
+ "Mese": {
+  "en": "Month",
+  "es": "Mes",
+  "fr": "Mois",
+  "de": "Monat"
+ },
+ "Metà pagina è vuota": {
+  "en": "Half the page is empty",
+  "es": "Media página está vacía",
+  "fr": "La moitié de la page est vide",
+  "de": "Die halbe Seite ist leer"
+ },
+ "Minimal": {
+  "en": "Minimal",
+  "es": "Minimal",
+  "fr": "Minimal",
+  "de": "Minimal"
+ },
+ "Modello": {
+  "en": "Template",
+  "es": "Plantilla",
+  "fr": "Modèle",
+  "de": "Vorlage"
+ },
+ "Modello «%@» non trovato.": {
+  "en": "Template “%@” not found.",
+  "es": "No se encontró la plantilla «%@».",
+  "fr": "Modèle « %@ » introuvable.",
+  "de": "Vorlage „%@“ nicht gefunden."
+ },
+ "Moderno": {
+  "en": "Modern",
+  "es": "Moderno",
+  "fr": "Moderne",
+  "de": "Modern"
+ },
+ "Molti selezionatori filtrano per zona.": {
+  "en": "Many recruiters filter by location.",
+  "es": "Muchos reclutadores filtran por zona.",
+  "fr": "Beaucoup de recruteurs filtrent par zone.",
+  "de": "Viele Recruiter filtern nach Region."
+ },
+ "Mostra": {
+  "en": "Show",
+  "es": "Mostrar",
+  "fr": "Afficher",
+  "de": "Anzeigen"
+ },
+ "Mostra la foto": {
+  "en": "Show Photo",
+  "es": "Mostrar la foto",
+  "fr": "Afficher la photo",
+  "de": "Foto anzeigen"
+ },
+ "Mostra nel CV": {
+  "en": "Show in CV",
+  "es": "Mostrar en el CV",
+  "fr": "Afficher dans le CV",
+  "de": "Im Lebenslauf zeigen"
+ },
+ "Mostra nel Finder": {
+  "en": "Show in Finder",
+  "es": "Mostrar en el Finder",
+  "fr": "Afficher dans le Finder",
+  "de": "Im Finder zeigen"
+ },
+ "Mostra o nascondi l'ispettore": {
+  "en": "Show or Hide Inspector",
+  "es": "Mostrar u ocultar el inspector",
+  "fr": "Afficher ou masquer l'inspecteur",
+  "de": "Informationen ein- oder ausblenden"
+ },
+ "Mostra solo la città": {
+  "en": "Show City Only",
+  "es": "Mostrar solo la ciudad",
+  "fr": "Afficher seulement la ville",
+  "de": "Nur Stadt anzeigen"
+ },
+ "Motore": {
+  "en": "Engine",
+  "es": "Motor",
+  "fr": "Moteur",
+  "de": "Modell"
+ },
+ "Nascondi": {
+  "en": "Hide",
+  "es": "Ocultar",
+  "fr": "Masquer",
+  "de": "Ausblenden"
+ },
+ "Nascondi la foto": {
+  "en": "Hide Photo",
+  "es": "Ocultar la foto",
+  "fr": "Masquer la photo",
+  "de": "Foto ausblenden"
+ },
+ "Nascondi o mostra": {
+  "en": "Hide or Show",
+  "es": "Ocultar o mostrar",
+  "fr": "Masquer ou afficher",
+  "de": "Aus- oder einblenden"
+ },
+ "Nazionalità": {
+  "en": "Nationality",
+  "es": "Nacionalidad",
+  "fr": "Nationalité",
+  "de": "Staatsangehörigkeit"
+ },
+ "Nel file non c'è testo leggibile.": {
+  "en": "The file has no readable text.",
+  "es": "El archivo no contiene texto legible.",
+  "fr": "Le fichier ne contient pas de texte lisible.",
+  "de": "Die Datei enthält keinen lesbaren Text."
+ },
+ "Nel testo estratto risulta «%@».": {
+  "en": "The extracted text reads “%@”.",
+  "es": "En el texto extraído aparece «%@».",
+  "fr": "Le texte extrait donne « %@ ».",
+  "de": "Im extrahierten Text steht „%@“."
+ },
+ "Nessun rilievo in questa categoria.": {
+  "en": "No findings in this category.",
+  "es": "Ninguna observación en esta categoría.",
+  "fr": "Aucune remarque dans cette catégorie.",
+  "de": "Keine Hinweise in dieser Kategorie."
+ },
+ "Nessun risultato misurabile": {
+  "en": "No measurable results",
+  "es": "Ningún resultado medible",
+  "fr": "Aucun résultat mesurable",
+  "de": "Keine messbaren Ergebnisse"
+ },
+ "Nessun volto riconosciuto: controlla l'inquadratura.": {
+  "en": "No face detected: check the framing.",
+  "es": "No se ha detectado ninguna cara: revisa el encuadre.",
+  "fr": "Aucun visage détecté : vérifiez le cadrage.",
+  "de": "Kein Gesicht erkannt: prüfe den Ausschnitt."
+ },
+ "Nessuna": {
+  "en": "None",
+  "es": "Ninguna",
+  "fr": "Aucune",
+  "de": "Keine"
+ },
+ "Nessuna selezione": {
+  "en": "No Selection",
+  "es": "Ninguna selección",
+  "fr": "Aucune sélection",
+  "de": "Keine Auswahl"
+ },
+ "Niente da segnalare": {
+  "en": "Nothing to Report",
+  "es": "Nada que señalar",
+  "fr": "Rien à signaler",
+  "de": "Nichts zu melden"
+ },
+ "No": {
+  "en": "No",
+  "es": "No",
+  "fr": "Non",
+  "de": "Nein"
+ },
+ "Nome": {
+  "en": "Name",
+  "es": "Nombre",
+  "fr": "Nom",
+  "de": "Name"
+ },
+ "Nome e cognome si leggono attaccati": {
+  "en": "First and last name are read as one word",
+  "es": "Nombre y apellido se leen juntos",
+  "fr": "Prénom et nom sont lus collés",
+  "de": "Vor- und Nachname werden zusammengeschrieben gelesen"
+ },
+ "Nome|persona": {
+  "en": "First Name",
+  "es": "Nombre",
+  "fr": "Prénom",
+  "de": "Vorname"
+ },
+ "Non entra in %d pagine nemmeno stringendo: nascondi qualche voce": {
+  "en": "Doesn't fit in %d pages even when tightened: hide some entries",
+  "es": "No cabe en %d páginas ni compactándolo: oculta alguna entrada",
+  "fr": "Ne tient pas sur %d pages même resserré : masquez quelques éléments",
+  "de": "Passt auch verdichtet nicht auf %d Seiten: Blenden Sie einige Einträge aus"
+ },
+ "Non entra in una pagina nemmeno stringendo: nascondi qualche voce": {
+  "en": "Doesn't fit on one page even when tightened: hide some entries",
+  "es": "No cabe en una página ni compactándolo: oculta alguna entrada",
+  "fr": "Ne tient pas sur une page même resserré : masquez quelques éléments",
+  "de": "Passt auch verdichtet nicht auf eine Seite: Blenden Sie einige Einträge aus"
+ },
+ "Normale": {
+  "en": "Normal",
+  "es": "Normal",
+  "fr": "Normale",
+  "de": "Normal"
+ },
+ "Nuova sezione": {
+  "en": "New Section",
+  "es": "Nueva sección",
+  "fr": "Nouvelle section",
+  "de": "Neuer Abschnitt"
+ },
+ "Nuova voce": {
+  "en": "New Entry",
+  "es": "Nueva entrada",
+  "fr": "Nouvelle entrée",
+  "de": "Neuer Eintrag"
+ },
+ "Nuovo CV": {
+  "en": "New CV",
+  "es": "Nuevo CV",
+  "fr": "Nouveau CV",
+  "de": "Neuer Lebenslauf"
+ },
+ "Nuovo CV…": {
+  "en": "New CV…",
+  "es": "Nuevo CV…",
+  "fr": "Nouveau CV…",
+  "de": "Neuer Lebenslauf …"
+ },
+ "Oltre i 100 caratteri l'occhio si perde: aumenta i margini o il corpo.": {
+  "en": "Beyond 100 characters the eye gets lost: increase the margins or text size.",
+  "es": "Más allá de 100 caracteres el ojo se pierde: aumenta los márgenes o el tamaño.",
+  "fr": "Au-delà de 100 caractères, l'œil se perd : augmentez les marges ou la taille.",
+  "de": "Über 100 Zeichen verliert sich das Auge: vergrößere Ränder oder Schrift."
+ },
+ "Oltre le 90 parole non lo legge nessuno: tieni solo l'essenziale.": {
+  "en": "Beyond 90 words nobody reads it: keep only the essentials.",
+  "es": "Más de 90 palabras no las lee nadie: deja solo lo esencial.",
+  "fr": "Au-delà de 90 mots, personne ne le lit : gardez l'essentiel.",
+  "de": "Über 90 Wörter liest niemand: behalte nur das Wesentliche."
+ },
+ "Operazione non riuscita: %@": {
+  "en": "The operation failed: %@",
+  "es": "No se pudo completar: %@",
+  "fr": "L'opération a échoué : %@",
+  "de": "Vorgang fehlgeschlagen: %@"
+ },
+ "Ordine cronologico": {
+  "en": "Chronological Order",
+  "es": "Orden cronológico",
+  "fr": "Ordre chronologique",
+  "de": "Chronologische Reihenfolge"
+ },
+ "Ottimo": {
+  "en": "Excellent",
+  "es": "Excelente",
+  "fr": "Excellent",
+  "de": "Sehr gut"
+ },
+ "Ovale": {
+  "en": "Oval",
+  "es": "Óvalo",
+  "fr": "Ovale",
+  "de": "Oval"
+ },
+ "PDF per ATS (una colonna, senza foto)": {
+  "en": "PDF for ATS (one column, no photo)",
+  "es": "PDF para ATS (una columna, sin foto)",
+  "fr": "PDF pour ATS (une colonne, sans photo)",
+  "de": "PDF für ATS (einspaltig, ohne Foto)"
+ },
+ "Paese": {
+  "en": "Country",
+  "es": "País",
+  "fr": "Pays",
+  "de": "Land"
+ },
+ "Paese dei CV nuovi": {
+  "en": "Country for New CVs",
+  "es": "País de los CV nuevos",
+  "fr": "Pays des nouveaux CV",
+  "de": "Land für neue Lebensläufe"
+ },
+ "Pagine": {
+  "en": "Pages",
+  "es": "Páginas",
+  "fr": "Pages",
+  "de": "Seiten"
+ },
+ "Pallino": {
+  "en": "Dot",
+  "es": "Punto",
+  "fr": "Point",
+  "de": "Punkt"
+ },
+ "Parole spezzate con il trattino a fine riga": {
+  "en": "Words hyphenated at line ends",
+  "es": "Palabras cortadas con guion al final de línea",
+  "fr": "Mots coupés par un trait d'union en fin de ligne",
+  "de": "Am Zeilenende getrennte Wörter"
+ },
+ "Part-time": {
+  "en": "Part-time",
+  "es": "Media jornada",
+  "fr": "Temps partiel",
+  "de": "Teilzeit"
+ },
+ "Patente": {
+  "en": "Driving Licence",
+  "es": "Carné de conducir",
+  "fr": "Permis",
+  "de": "Führerschein"
+ },
+ "Pennello": {
+  "en": "Brush",
+  "es": "Pincel",
+  "fr": "Pinceau",
+  "de": "Pinsel"
+ },
+ "Playfair e DM Sans": {
+  "en": "Playfair and DM Sans",
+  "es": "Playfair y DM Sans",
+  "fr": "Playfair et DM Sans",
+  "de": "Playfair und DM Sans"
+ },
+ "Poche righe su una pagina nuova sembrano un errore: adatta il CV a una pagina in meno.": {
+  "en": "A few lines on a new page look like a mistake: fit the CV to one page less.",
+  "es": "Unas pocas líneas en una página nueva parecen un error: ajusta el CV a una página menos.",
+  "fr": "Quelques lignes sur une nouvelle page ressemblent à une erreur : ajustez le CV à une page de moins.",
+  "de": "Ein paar Zeilen auf einer neuen Seite wirken wie ein Fehler: Passen Sie den Lebenslauf an eine Seite weniger an."
+ },
+ "Premi": {
+  "en": "Awards",
+  "es": "Premios",
+  "fr": "Distinctions",
+  "de": "Auszeichnungen"
+ },
+ "Premio": {
+  "en": "Award",
+  "es": "Premio",
+  "fr": "Distinction",
+  "de": "Auszeichnung"
+ },
+ "Principale": {
+  "en": "Main",
+  "es": "Principal",
+  "fr": "Principale",
+  "de": "Haupt"
+ },
+ "Profilo": {
+  "en": "Profile",
+  "es": "Perfil",
+  "fr": "Profil",
+  "de": "Profil"
+ },
+ "Profilo molto breve (%d parole)": {
+  "en": "Very short profile (%d words)",
+  "es": "Perfil muy breve (%d palabras)",
+  "fr": "Profil très court (%d mots)",
+  "de": "Sehr kurzes Profil (%d Wörter)"
+ },
+ "Profilo troppo lungo (%d parole)": {
+  "en": "Profile too long (%d words)",
+  "es": "Perfil demasiado largo (%d palabras)",
+  "fr": "Profil trop long (%d mots)",
+  "de": "Profil zu lang (%d Wörter)"
+ },
+ "Progetti": {
+  "en": "Projects",
+  "es": "Proyectos",
+  "fr": "Projets",
+  "de": "Projekte"
+ },
+ "Progetto": {
+  "en": "Project",
+  "es": "Proyecto",
+  "fr": "Projet",
+  "de": "Projekt"
+ },
+ "Provincia": {
+  "en": "State/Province",
+  "es": "Provincia",
+  "fr": "Région",
+  "de": "Bundesland"
+ },
+ "Pubblicazione": {
+  "en": "Publication",
+  "es": "Publicación",
+  "fr": "Publication",
+  "de": "Veröffentlichung"
+ },
+ "Pubblicazioni": {
+  "en": "Publications",
+  "es": "Publicaciones",
+  "fr": "Publications",
+  "de": "Veröffentlichungen"
+ },
+ "Punteggio %d su 100": {
+  "en": "Score %d out of 100",
+  "es": "Puntuación %d de 100",
+  "fr": "Score %d sur 100",
+  "de": "Punktzahl %d von 100"
+ },
+ "Punteggio %d su 100: %@": {
+  "en": "Score %d out of 100: %@",
+  "es": "Puntuación %d de 100: %@",
+  "fr": "Score %d sur 100 : %@",
+  "de": "Punktzahl %d von 100: %@"
+ },
+ "Punti": {
+  "en": "Bullet Points",
+  "es": "Viñetas",
+  "fr": "Puces",
+  "de": "Aufzählungspunkte"
+ },
+ "Punti elenco": {
+  "en": "Bullets",
+  "es": "Viñetas",
+  "fr": "Puces",
+  "de": "Aufzählungszeichen"
+ },
+ "Punti elenco con punteggiatura finale mista": {
+  "en": "Bullet points with mixed end punctuation",
+  "es": "Viñetas con puntuación final mixta",
+  "fr": "Puces avec ponctuation finale mélangée",
+  "de": "Aufzählungspunkte mit uneinheitlichem Satzende"
+ },
+ "Punto troppo breve: «%@»": {
+  "en": "Bullet point too short: “%@”",
+  "es": "Viñeta demasiado breve: «%@»",
+  "fr": "Puce trop courte : « %@ »",
+  "de": "Punkt zu kurz: „%@“"
+ },
+ "Punto troppo lungo (%d parole)": {
+  "en": "Bullet point too long (%d words)",
+  "es": "Viñeta demasiado larga (%d palabras)",
+  "fr": "Puce trop longue (%d mots)",
+  "de": "Punkt zu lang (%d Wörter)"
+ },
+ "Può portare a scartare il CV per evitare discriminazioni.": {
+  "en": "It can get the CV rejected to avoid discrimination.",
+  "es": "Puede hacer que descarten el CV para evitar discriminaciones.",
+  "fr": "Le CV peut être écarté pour éviter toute discrimination.",
+  "de": "Der Lebenslauf kann deshalb aussortiert werden, um Diskriminierung zu vermeiden."
+ },
+ "Quadrato": {
+  "en": "Square",
+  "es": "Cuadrado",
+  "fr": "Carré",
+  "de": "Quadrat"
+ },
+ "Questo Mac non supporta Apple Intelligence.": {
+  "en": "This Mac doesn't support Apple Intelligence.",
+  "es": "Este Mac no es compatible con Apple Intelligence.",
+  "fr": "Ce Mac ne prend pas en charge Apple Intelligence.",
+  "de": "Dieser Mac unterstützt Apple Intelligence nicht."
+ },
+ "Questo file non è un'immagine che si possa usare.": {
+  "en": "This file isn't a usable image.",
+  "es": "Este archivo no es una imagen utilizable.",
+  "fr": "Ce fichier n'est pas une image utilisable.",
+  "de": "Diese Datei ist kein verwendbares Bild."
+ },
+ "Referenza": {
+  "en": "Reference",
+  "es": "Referencia",
+  "fr": "Référence",
+  "de": "Referenz"
+ },
+ "Referenze": {
+  "en": "References",
+  "es": "Referencias",
+  "fr": "Références",
+  "de": "Referenzen"
+ },
+ "Regno Unito": {
+  "en": "United Kingdom",
+  "es": "Reino Unido",
+  "fr": "Royaume-Uni",
+  "de": "Vereinigtes Königreich"
+ },
+ "Riduci": {
+  "en": "Zoom Out",
+  "es": "Reducir",
+  "fr": "Zoom arrière",
+  "de": "Verkleinern"
+ },
+ "Riduci la foto o il titolo: il contenuto deve arrivare prima.": {
+  "en": "Shrink the photo or title: the content should come sooner.",
+  "es": "Reduce la foto o el título: el contenido debe llegar antes.",
+  "fr": "Réduisez la photo ou le titre : le contenu doit arriver plus tôt.",
+  "de": "Verkleinere Foto oder Titel: der Inhalt soll früher beginnen."
+ },
+ "Righe molto lunghe (circa %d caratteri)": {
+  "en": "Very long lines (about %d characters)",
+  "es": "Líneas muy largas (unos %d caracteres)",
+  "fr": "Lignes très longues (environ %d caractères)",
+  "de": "Sehr lange Zeilen (etwa %d Zeichen)"
+ },
+ "Rimuovi": {
+  "en": "Remove",
+  "es": "Eliminar",
+  "fr": "Supprimer",
+  "de": "Entfernen"
+ },
+ "Rinomina": {
+  "en": "Rename",
+  "es": "Renombrar",
+  "fr": "Renommer",
+  "de": "Umbenennen"
+ },
+ "Rinomina…": {
+  "en": "Rename…",
+  "es": "Renombrar…",
+  "fr": "Renommer…",
+  "de": "Umbenennen …"
+ },
+ "Ripeti": {
+  "en": "Redo",
+  "es": "Rehacer",
+  "fr": "Rétablir",
+  "de": "Wiederholen"
+ },
+ "Ripristina il modello": {
+  "en": "Reset to Template",
+  "es": "Restablecer la plantilla",
+  "fr": "Rétablir le modèle",
+  "de": "Vorlage wiederherstellen"
+ },
+ "Risoluzione bassa: in stampa si vedrà sgranata.": {
+  "en": "Low resolution: it will look grainy when printed.",
+  "es": "Resolución baja: impresa se verá pixelada.",
+  "fr": "Résolution faible : elle sera pixellisée à l'impression.",
+  "de": "Geringe Auflösung: im Druck wirkt es körnig."
+ },
+ "Risposta dell'IA non valida: %@": {
+  "en": "Invalid AI response: %@",
+  "es": "Respuesta de la IA no válida: %@",
+  "fr": "Réponse de l'IA non valide : %@",
+  "de": "Ungültige KI-Antwort: %@"
+ },
+ "Ruolo": {
+  "en": "Role",
+  "es": "Puesto",
+  "fr": "Poste",
+  "de": "Position"
+ },
+ "Ruolo e azienda": {
+  "en": "Role and Company",
+  "es": "Puesto y empresa",
+  "fr": "Poste et entreprise",
+  "de": "Position und Unternehmen"
+ },
+ "Salvataggio non riuscito: %@": {
+  "en": "Saving failed: %@",
+  "es": "No se pudo guardar: %@",
+  "fr": "Échec de l'enregistrement : %@",
+  "de": "Sichern fehlgeschlagen: %@"
+ },
+ "Scadenza": {
+  "en": "Expiry",
+  "es": "Caducidad",
+  "fr": "Expiration",
+  "de": "Ablauf"
+ },
+ "Scegli o trascina qui una foto": {
+  "en": "Choose or drop a photo here",
+  "es": "Elige o arrastra aquí una foto",
+  "fr": "Choisissez ou déposez une photo ici",
+  "de": "Foto auswählen oder hierher ziehen"
+ },
+ "Scegli paese, lingua e modello": {
+  "en": "Choose country, language and template",
+  "es": "Elige país, idioma y plantilla",
+  "fr": "Choisissez pays, langue et modèle",
+  "de": "Land, Sprache und Vorlage wählen"
+ },
+ "Scegli un curriculum da importare": {
+  "en": "Choose a CV to import",
+  "es": "Elige un CV para importar",
+  "fr": "Choisissez un CV à importer",
+  "de": "Wähle einen Lebenslauf zum Importieren"
+ },
+ "Scegli una foto per il CV": {
+  "en": "Choose a photo for your CV",
+  "es": "Elige una foto para el CV",
+  "fr": "Choisissez une photo pour le CV",
+  "de": "Wähle ein Foto für den Lebenslauf"
+ },
+ "Scegli: tutti con il punto finale o tutti senza.": {
+  "en": "Choose: all with a final period or none.",
+  "es": "Elige: todas con punto final o ninguna.",
+  "fr": "Choisissez : toutes avec un point final ou aucune.",
+  "de": "Entscheide dich: alle mit Schlusspunkt oder keiner."
+ },
+ "Scegli…": {
+  "en": "Choose…",
+  "es": "Elegir…",
+  "fr": "Choisir…",
+  "de": "Auswählen …"
+ },
+ "Scheda": {
+  "en": "Tab",
+  "es": "Pestaña",
+  "fr": "Onglet",
+  "de": "Tab"
+ },
+ "Se YourCV ti è utile, lascia una stella al progetto": {
+  "en": "If YourCV is useful to you, star the project",
+  "es": "Si YourCV te resulta útil, dale una estrella al proyecto",
+  "fr": "Si YourCV vous est utile, mettez une étoile au projet",
+  "de": "Wenn dir YourCV hilft, gib dem Projekt einen Stern"
+ },
+ "Se in quel periodo hai studiato o fatto altro, scrivilo.": {
+  "en": "If you studied or did something else in that period, say so.",
+  "es": "Si en ese periodo estudiaste o hiciste otra cosa, escríbelo.",
+  "fr": "Si vous avez étudié ou fait autre chose pendant cette période, indiquez-le.",
+  "de": "Wenn du in der Zeit studiert oder etwas anderes gemacht hast, schreib es dazu."
+ },
+ "Sede": {
+  "en": "Location",
+  "es": "Ubicación",
+  "fr": "Lieu",
+  "de": "Ort"
+ },
+ "Segnala un problema": {
+  "en": "Report a Problem",
+  "es": "Informar de un problema",
+  "fr": "Signaler un problème",
+  "de": "Problem melden"
+ },
+ "Senza data di nascita": {
+  "en": "No date of birth",
+  "es": "Sin fecha de nacimiento",
+  "fr": "Sans date de naissance",
+  "de": "Ohne Geburtsdatum"
+ },
+ "Senza foto": {
+  "en": "No photo",
+  "es": "Sin foto",
+  "fr": "Sans photo",
+  "de": "Ohne Foto"
+ },
+ "Serif classico con intestazione centrata e titoli in maiuscoletto: adatto a profili umanistici, legali e amministrativi.": {
+  "en": "Classic serif with a centered header and small-caps headings: suited to humanities, legal and administrative profiles.",
+  "es": "Serif clásica con encabezado centrado y títulos en versalitas: ideal para perfiles de humanidades, jurídicos y administrativos.",
+  "fr": "Serif classique, en-tête centré et titres en petites capitales : idéal pour les profils littéraires, juridiques et administratifs.",
+  "de": "Klassische Serifenschrift mit zentrierter Kopfzeile und Kapitälchen: passend für geisteswissenschaftliche, juristische und Verwaltungsprofile."
+ },
+ "Serif e Inter": {
+  "en": "Serif and Inter",
+  "es": "Serif e Inter",
+  "fr": "Serif et Inter",
+  "de": "Serif und Inter"
+ },
+ "Serve solo a importare un CV esistente: riconosce sezioni e date quando le regole non bastano. Tutto resta sul Mac.": {
+  "en": "Only used to import an existing CV: it recognizes sections and dates when the rules aren't enough. Everything stays on your Mac.",
+  "es": "Solo sirve para importar un CV existente: reconoce secciones y fechas cuando las reglas no bastan. Todo se queda en el Mac.",
+  "fr": "Sert uniquement à importer un CV existant : reconnaît sections et dates quand les règles ne suffisent pas. Tout reste sur le Mac.",
+  "de": "Wird nur beim Importieren eines vorhandenen Lebenslaufs verwendet: erkennt Abschnitte und Daten, wenn die Regeln nicht reichen. Alles bleibt auf dem Mac."
+ },
+ "Server compatibile OpenAI": {
+  "en": "OpenAI-compatible server",
+  "es": "Servidor compatible con OpenAI",
+  "fr": "Serveur compatible OpenAI",
+  "de": "OpenAI-kompatibler Server"
+ },
+ "Sezione": {
+  "en": "Section",
+  "es": "Sección",
+  "fr": "Section",
+  "de": "Abschnitt"
+ },
+ "Sezione rimossa": {
+  "en": "Section removed",
+  "es": "Sección eliminada",
+  "fr": "Section supprimée",
+  "de": "Abschnitt entfernt"
+ },
+ "Sezione «%@» non riconosciuta: importata come sezione personalizzata": {
+  "en": "Section “%@” not recognized: imported as a custom section",
+  "es": "Sección «%@» no reconocida: importada como sección personalizada",
+  "fr": "Section « %@ » non reconnue : importée comme section personnalisée",
+  "de": "Abschnitt „%@“ nicht erkannt: als eigener Abschnitt importiert"
+ },
+ "Sfondo": {
+  "en": "Background",
+  "es": "Fondo",
+  "fr": "Arrière-plan",
+  "de": "Hintergrund"
+ },
+ "Si può recuperare dal Cestino del Finder.": {
+  "en": "You can recover it from the Trash in Finder.",
+  "es": "Puedes recuperarlo de la Papelera del Finder.",
+  "fr": "Vous pouvez le récupérer dans la Corbeille du Finder.",
+  "de": "Du kannst ihn aus dem Papierkorb im Finder wiederherstellen."
+ },
+ "Sinistra": {
+  "en": "Left",
+  "es": "Izquierda",
+  "fr": "Gauche",
+  "de": "Links"
+ },
+ "Sito": {
+  "en": "Website",
+  "es": "Sitio web",
+  "fr": "Site web",
+  "de": "Website"
+ },
+ "Sostituisci…": {
+  "en": "Replace…",
+  "es": "Sustituir…",
+  "fr": "Remplacer…",
+  "de": "Ersetzen …"
+ },
+ "Sotto": {
+  "en": "Below",
+  "es": "Debajo",
+  "fr": "Dessous",
+  "de": "Darunter"
+ },
+ "Sottotitolo": {
+  "en": "Subtitle",
+  "es": "Subtítulo",
+  "fr": "Sous-titre",
+  "de": "Untertitel"
+ },
+ "Spagna": {
+  "en": "Spain",
+  "es": "España",
+  "fr": "Espagne",
+  "de": "Spanien"
+ },
+ "Spazi doppi o prima della punteggiatura": {
+  "en": "Double spaces or spaces before punctuation",
+  "es": "Espacios dobles o antes de la puntuación",
+  "fr": "Doubles espaces ou espaces avant la ponctuation",
+  "de": "Doppelte Leerzeichen oder Leerzeichen vor Satzzeichen"
+ },
+ "Sposta giù": {
+  "en": "Move Down",
+  "es": "Bajar",
+  "fr": "Descendre",
+  "de": "Nach unten"
+ },
+ "Sposta nel Cestino": {
+  "en": "Move to Trash",
+  "es": "Trasladar a la Papelera",
+  "fr": "Placer dans la Corbeille",
+  "de": "In den Papierkorb legen"
+ },
+ "Sposta su": {
+  "en": "Move Up",
+  "es": "Subir",
+  "fr": "Monter",
+  "de": "Nach oben"
+ },
+ "Sposta una sezione dall'altra parte (Stile → Colonne).": {
+  "en": "Move a section to the other side (Style → Columns).",
+  "es": "Mueve una sección al otro lado (Estilo → Columnas).",
+  "fr": "Déplacez une section de l'autre côté (Style → Colonnes).",
+  "de": "Verschiebe einen Abschnitt auf die andere Seite (Stil → Spalten)."
+ },
+ "Spostare «%@» nel Cestino?": {
+  "en": "Move “%@” to the Trash?",
+  "es": "¿Trasladar «%@» a la Papelera?",
+  "fr": "Placer « %@ » dans la Corbeille ?",
+  "de": "„%@“ in den Papierkorb legen?"
+ },
+ "Standard del paese": {
+  "en": "Country Standards",
+  "es": "Normas del país",
+  "fr": "Usages du pays",
+  "de": "Landesstandards"
+ },
+ "Stati Uniti": {
+  "en": "United States",
+  "es": "Estados Unidos",
+  "fr": "États-Unis",
+  "de": "Vereinigte Staaten"
+ },
+ "Stella su GitHub": {
+  "en": "Star on GitHub",
+  "es": "Estrella en GitHub",
+  "fr": "Étoile sur GitHub",
+  "de": "Stern auf GitHub"
+ },
+ "Stile": {
+  "en": "Style",
+  "es": "Estilo",
+  "fr": "Style",
+  "de": "Stil"
+ },
+ "Struttura": {
+  "en": "Structure",
+  "es": "Estructura",
+  "fr": "Structure",
+  "de": "Struktur"
+ },
+ "Sì": {
+  "en": "Yes",
+  "es": "Sí",
+  "fr": "Oui",
+  "de": "Ja"
+ },
+ "Tecnico": {
+  "en": "Technical",
+  "es": "Técnico",
+  "fr": "Technique",
+  "de": "Technisch"
+ },
+ "Tecnologie": {
+  "en": "Technologies",
+  "es": "Tecnologías",
+  "fr": "Technologies",
+  "de": "Technologien"
+ },
+ "Telefono": {
+  "en": "Phone",
+  "es": "Teléfono",
+  "fr": "Téléphone",
+  "de": "Telefon"
+ },
+ "Tempo pieno": {
+  "en": "Full-time",
+  "es": "Jornada completa",
+  "fr": "Temps plein",
+  "de": "Vollzeit"
+ },
+ "Tesi": {
+  "en": "Thesis",
+  "es": "Tesis",
+  "fr": "Mémoire",
+  "de": "Abschlussarbeit"
+ },
+ "Tesi o progetto": {
+  "en": "Thesis or Project",
+  "es": "Tesis o proyecto",
+  "fr": "Mémoire ou projet",
+  "de": "Abschlussarbeit oder Projekt"
+ },
+ "Testo": {
+  "en": "Text",
+  "es": "Texto",
+  "fr": "Texte",
+  "de": "Text"
+ },
+ "Testo semplice": {
+  "en": "Plain Text",
+  "es": "Texto sin formato",
+  "fr": "Texte brut",
+  "de": "Reiner Text"
+ },
+ "Tipo": {
+  "en": "Type",
+  "es": "Tipo",
+  "fr": "Type",
+  "de": "Art"
+ },
+ "Tirocinio": {
+  "en": "Internship",
+  "es": "Prácticas",
+  "fr": "Stage",
+  "de": "Praktikum"
+ },
+ "Titoli di sezione": {
+  "en": "Section Headings",
+  "es": "Títulos de sección",
+  "fr": "Titres de section",
+  "de": "Abschnittsüberschriften"
+ },
+ "Titoli e voci": {
+  "en": "Headings and Entries",
+  "es": "Títulos y entradas",
+  "fr": "Titres et entrées",
+  "de": "Überschriften und Einträge"
+ },
+ "Titolo": {
+  "en": "Title",
+  "es": "Título",
+  "fr": "Titre",
+  "de": "Titel"
+ },
+ "Titolo di studio": {
+  "en": "Degree",
+  "es": "Titulación",
+  "fr": "Diplôme",
+  "de": "Abschluss"
+ },
+ "Titolo non standard: «%@»": {
+  "en": "Non-standard heading: “%@”",
+  "es": "Título no estándar: «%@»",
+  "fr": "Titre non standard : « %@ »",
+  "de": "Unübliche Überschrift: „%@“"
+ },
+ "Titolo professionale": {
+  "en": "Job Title",
+  "es": "Puesto",
+  "fr": "Intitulé de poste",
+  "de": "Berufsbezeichnung"
+ },
+ "Trascina per inquadrare": {
+  "en": "Drag to frame",
+  "es": "Arrastra para encuadrar",
+  "fr": "Faites glisser pour cadrer",
+  "de": "Zum Ausrichten ziehen"
+ },
+ "Trascina qui un PDF, Word o un'immagine": {
+  "en": "Drop a PDF, Word file or image here",
+  "es": "Arrastra aquí un PDF, un Word o una imagen",
+  "fr": "Déposez ici un PDF, un Word ou une image",
+  "de": "PDF, Word-Datei oder Bild hierher ziehen"
+ },
+ "Trattino": {
+  "en": "Dash",
+  "es": "Guion",
+  "fr": "Tiret",
+  "de": "Strich"
+ },
+ "Tre o quattro righe in apertura: chi sei, cosa sai fare, cosa cerchi.": {
+  "en": "Three or four opening lines: who you are, what you can do, what you're looking for.",
+  "es": "Tres o cuatro líneas al principio: quién eres, qué sabes hacer, qué buscas.",
+  "fr": "Trois ou quatre lignes d'ouverture : qui vous êtes, ce que vous savez faire, ce que vous cherchez.",
+  "de": "Drei, vier Zeilen zu Beginn: wer du bist, was du kannst, was du suchst."
+ },
+ "Tutti i CV": {
+  "en": "All CVs",
+  "es": "Todos los CV",
+  "fr": "Tous les CV",
+  "de": "Alle Lebensläufe"
+ },
+ "Un ATS legge «ma-» e «turata» come due parole diverse.": {
+  "en": "An ATS reads “manage-” and “ment” as two different words.",
+  "es": "Un ATS lee «ges-» y «tión» como dos palabras distintas.",
+  "fr": "Un ATS lit « ges- » et « tion » comme deux mots différents.",
+  "de": "Ein ATS liest „Manage-“ und „ment“ als zwei verschiedene Wörter."
+ },
+ "Un ATS non leggerebbe niente.": {
+  "en": "An ATS wouldn't read anything.",
+  "es": "Un ATS no leería nada.",
+  "fr": "Un ATS ne lirait rien.",
+  "de": "Ein ATS würde nichts lesen."
+ },
+ "Un numero colpisce più di un aggettivo: «tempi ridotti del 30%%», «20 clienti seguiti».": {
+  "en": "A number says more than an adjective: “cut lead times by 30%%”, “managed 20 clients”.",
+  "es": "Un número impacta más que un adjetivo: «tiempos reducidos un 30 %%», «20 clientes atendidos».",
+  "fr": "Un chiffre frappe plus qu'un adjectif : « délais réduits de 30 %% », « 20 clients suivis ».",
+  "de": "Eine Zahl wirkt stärker als ein Adjektiv: „Durchlaufzeit um 30 %% gesenkt“, „20 Kunden betreut“."
+ },
+ "Un periodo di %d mesi senza esperienze": {
+  "en": "A %d-month gap with no experience",
+  "es": "Un periodo de %d meses sin experiencia",
+  "fr": "Une période de %d mois sans expérience",
+  "de": "Eine Lücke von %d Monaten ohne Erfahrung"
+ },
+ "Un punto efficace dice cosa hai fatto e con quale risultato.": {
+  "en": "A strong bullet point says what you did and with what result.",
+  "es": "Una buena viñeta dice qué hiciste y con qué resultado.",
+  "fr": "Une bonne puce dit ce que vous avez fait et avec quel résultat.",
+  "de": "Ein guter Punkt sagt, was du getan hast und mit welchem Ergebnis."
+ },
+ "Un selezionatore straniero, e il suo ATS, cercano parole chiave nella loro lingua.": {
+  "en": "A foreign recruiter, and their ATS, search for keywords in their own language.",
+  "es": "Un reclutador extranjero, y su ATS, buscan palabras clave en su idioma.",
+  "fr": "Un recruteur étranger, et son ATS, cherchent des mots-clés dans leur langue.",
+  "de": "Ausländische Recruiter und ihre ATS suchen Schlüsselwörter in ihrer Sprache."
+ },
+ "Un testo esce dal margine": {
+  "en": "Some text runs past the margin",
+  "es": "Un texto sale del margen",
+  "fr": "Un texte dépasse de la marge",
+  "de": "Ein Text ragt über den Rand"
+ },
+ "Una colonna": {
+  "en": "One Column",
+  "es": "Una columna",
+  "fr": "Une colonne",
+  "de": "Einspaltig"
+ },
+ "Una colonna essenziale, tanto spazio bianco, nessuna decorazione: la scelta più sicura per gli ATS.": {
+  "en": "One essential column, plenty of white space, no decoration: the safest choice for ATS.",
+  "es": "Una columna esencial, mucho espacio en blanco, sin adornos: la opción más segura para los ATS.",
+  "fr": "Une colonne épurée, beaucoup de blanc, aucune décoration : le choix le plus sûr pour les ATS.",
+  "de": "Eine schlichte Spalte, viel Weißraum, keine Verzierungen: die sicherste Wahl für ATS."
+ },
+ "Una colonna, serif sobria: la più sicura per gli ATS.": {
+  "en": "One column, understated serif: the safest choice for ATS.",
+  "es": "Una columna, serif sobria: la más segura para los ATS.",
+  "fr": "Une colonne, serif sobre : le plus sûr pour les ATS.",
+  "de": "Einspaltig, schlichte Serifenschrift: am sichersten für ATS."
+ },
+ "Una riga sotto il nome («Sviluppatore web», «Contabile») dice subito chi sei.": {
+  "en": "A line under your name (“Web Developer”, “Accountant”) says right away who you are.",
+  "es": "Una línea bajo el nombre («Desarrollador web», «Contable») dice enseguida quién eres.",
+  "fr": "Une ligne sous le nom (« Développeur web », « Comptable ») dit tout de suite qui vous êtes.",
+  "de": "Eine Zeile unter dem Namen („Webentwickler“, „Buchhalterin“) sagt sofort, wer du bist."
+ },
+ "Usa %@": {
+  "en": "Use %@",
+  "es": "Usar %@",
+  "fr": "Utiliser %@",
+  "de": "%@ verwenden"
+ },
+ "Usa il titolo standard": {
+  "en": "Use Standard Heading",
+  "es": "Usar el título estándar",
+  "fr": "Utiliser le titre standard",
+  "de": "Standardüberschrift verwenden"
+ },
+ "Usa l'intelligenza artificiale": {
+  "en": "Use artificial intelligence",
+  "es": "Usar inteligencia artificial",
+  "fr": "Utiliser l'intelligence artificielle",
+  "de": "Künstliche Intelligenz verwenden"
+ },
+ "Va bene da stampare e da mandare per email; per i portali di candidatura esporta anche il «PDF per ATS».": {
+  "en": "Fine for printing and emailing; for application portals also export the “PDF for ATS”.",
+  "es": "Vale para imprimir y enviar por correo; para portales de empleo exporta también el «PDF para ATS».",
+  "fr": "Convient pour l'impression et l'e-mail ; pour les portails de candidature, exportez aussi le « PDF pour ATS ».",
+  "de": "Gut zum Drucken und Mailen; für Bewerbungsportale zusätzlich das „PDF für ATS“ exportieren."
+ },
+ "Verifica": {
+  "en": "Check",
+  "es": "Comprobar",
+  "fr": "Vérifier",
+  "de": "Prüfen"
+ },
+ "Versione %@": {
+  "en": "Version %@",
+  "es": "Versión %@",
+  "fr": "Version %@",
+  "de": "Version %@"
+ },
+ "Via": {
+  "en": "Street",
+  "es": "Calle",
+  "fr": "Rue",
+  "de": "Straße"
+ },
+ "Visibile": {
+  "en": "Visible",
+  "es": "Visible",
+  "fr": "Visible",
+  "de": "Sichtbar"
+ },
+ "Voce": {
+  "en": "Entry",
+  "es": "Entrada",
+  "fr": "Entrée",
+  "de": "Eintrag"
+ },
+ "Voce rimossa": {
+  "en": "Entry removed",
+  "es": "Entrada eliminada",
+  "fr": "Entrée supprimée",
+  "de": "Eintrag entfernt"
+ },
+ "Volontariato": {
+  "en": "Volunteering",
+  "es": "Voluntariado",
+  "fr": "Bénévolat",
+  "de": "Ehrenamt"
+ },
+ "Voto": {
+  "en": "Grade",
+  "es": "Nota",
+  "fr": "Mention",
+  "de": "Note"
+ },
+ "YourCV su GitHub": {
+  "en": "YourCV on GitHub",
+  "es": "YourCV en GitHub",
+  "fr": "YourCV sur GitHub",
+  "de": "YourCV auf GitHub"
+ },
+ "Zoom": {
+  "en": "Zoom",
+  "es": "Zoom",
+  "fr": "Zoom",
+  "de": "Zoom"
+ },
+ "fino a %d pagine": {
+  "en": "up to %d pages",
+  "es": "hasta %d páginas",
+  "fr": "jusqu'à %d pages",
+  "de": "bis zu %d Seiten"
+ },
+ "in corso": {
+  "en": "present",
+  "es": "actualidad",
+  "fr": "aujourd'hui",
+  "de": "heute"
+ },
+ "ore": {
+  "en": "hours",
+  "es": "horas",
+  "fr": "heures",
+  "de": "Stunden"
+ },
+ "scade": {
+  "en": "expires",
+  "es": "caduca",
+  "fr": "expire",
+  "de": "gültig bis"
+ },
+ "«%@» compare in più gruppi di competenze": {
+  "en": "“%@” appears in more than one skill group",
+  "es": "«%@» aparece en varios grupos de competencias",
+  "fr": "« %@ » apparaît dans plusieurs groupes de compétences",
+  "de": "„%@“ steht in mehreren Kenntnisgruppen"
+ },
+ "«%@» non dice cosa hai fatto": {
+  "en": "“%@” doesn't say what you did",
+  "es": "«%@» no dice qué hiciste",
+  "fr": "« %@ » ne dit pas ce que vous avez fait",
+  "de": "„%@“ sagt nicht, was du gemacht hast"
+ },
+ "«%@» non ha date": {
+  "en": "“%@” has no dates",
+  "es": "«%@» no tiene fechas",
+  "fr": "« %@ » n'a pas de dates",
+  "de": "„%@“ hat keine Daten"
+ },
+ "«%@» spostato nel Cestino": {
+  "en": "“%@” moved to the Trash",
+  "es": "«%@» trasladado a la Papelera",
+  "fr": "« %@ » placé dans la Corbeille",
+  "de": "„%@“ in den Papierkorb gelegt"
+ }
+}

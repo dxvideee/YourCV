@@ -1,0 +1,23 @@
+{
+  "id": "moderno",
+  "nome": "Moderno",
+  "descrizione": "Barra laterale per contatti, lingue e competenze; il contenuto principale resta prima nell'ordine di lettura.",
+  "disposizione": "barra-laterale",
+  "gettoni": {
+    "coppiaCaratteri": "inter",
+    "corpo": 9.5,
+    "accento": "#0f5e73",
+    "colore": "#1b1d21",
+    "sfondo": "#ffffff",
+    "densita": "normale",
+    "margini": 34,
+    "titoloCaso": "maiuscolo",
+    "titoloDecorazione": "barra",
+    "posizioneDate": "destra",
+    "formaPunti": "trattino",
+    "foto": "cerchio",
+    "formatoDate": "Mese aaaa",
+    "latoBarra": "sinistra"
+  },
+  "colonne": {}
+}

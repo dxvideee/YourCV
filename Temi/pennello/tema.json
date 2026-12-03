@@ -1,0 +1,33 @@
+{
+  "id": "pennello",
+  "nome": "Pennello",
+  "descrizione": "Due colonne espressive: nome grande, foto ovale, titoli con pennellata.",
+  "disposizione": "due-colonne",
+  "gettoni": {
+    "coppiaCaratteri": "poppins-bebas",
+    "corpo": 10.5,
+    "accento": "#0c499e",
+    "colore": "#19191f",
+    "sfondo": "#e7f6ff",
+    "densita": "normale",
+    "margini": 34,
+    "titoloCaso": "maiuscolo",
+    "titoloDecorazione": "pennello",
+    "posizioneDate": "sotto",
+    "formaPunti": "disco",
+    "foto": "ovale",
+    "formatoDate": "Mese aaaa",
+    "latoBarra": "sinistra"
+  },
+  "colonne": {
+    "due-colonne": [
+      "formazione",
+      "competenze",
+      "certificazioni",
+      "corsi",
+      "volontariato",
+      "premi",
+      "pubblicazioni"
+    ]
+  }
+}

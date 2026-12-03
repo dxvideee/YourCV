@@ -1,0 +1,451 @@
+{
+  "id" : "00000000-0000-4000-8000-000000000001",
+  "lingua" : "it",
+  "schema" : 1,
+  "sezioni" : [
+    {
+      "id" : "00000000-0000-4000-8000-000100000000",
+      "ordineCronologico" : true,
+      "tipo" : "intestazione",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "cognome" : "Brambilla",
+            "foto" : true,
+            "nome" : "Elena",
+            "sottotitolo" : "Laureanda in Informatica",
+            "titolo" : "Sviluppatrice software junior"
+          },
+          "id" : "00000000-0000-4000-8000-000100000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-000200000000",
+      "ordineCronologico" : true,
+      "tipo" : "contatti",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "cap" : "10100",
+            "citta" : "Torino",
+            "dataNascita" : {
+              "anno" : 2002,
+              "giorno" : 14,
+              "mese" : 5
+            },
+            "email" : "elena.brambilla@example.com",
+            "github" : "https://github.com/elena-esempio",
+            "linkedin" : "https://www.linkedin.com/in/elena-brambilla-esempio",
+            "paese" : "Italia",
+            "provincia" : "TO",
+            "soloCitta" : true,
+            "telefono" : "+39 011 5550142",
+            "via" : "Via dei Tigli 12"
+          },
+          "id" : "00000000-0000-4000-8000-000200000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-000300000000",
+      "ordineCronologico" : true,
+      "tipo" : "profilo",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "testo" : "Studentessa di Informatica con **esperienza pratica** in sviluppo web e test del software. Lavoro con metodo e curiosità, in autonomia o in *gruppo*, e mi piace trasformare un problema vago in una soluzione chiara."
+          },
+          "id" : "00000000-0000-4000-8000-000300000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-000400000000",
+      "ordineCronologico" : true,
+      "tipo" : "esperienze",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "citta" : "Torino",
+            "competenze" : [
+              "TypeScript",
+              "React",
+              "Git"
+            ],
+            "datore" : "Officine Digitali Srl",
+            "inCorso" : true,
+            "inizio" : {
+              "anno" : 2026,
+              "mese" : 3
+            },
+            "punti" : [
+              "Componenti web in TypeScript per il portale clienti",
+              "Test automatici: controlli manuali ridotti del 30%"
+            ],
+            "ruolo" : "Tirocinante sviluppatrice",
+            "tipo" : "tirocinio"
+          },
+          "id" : "00000000-0000-4000-8000-000400000001",
+          "visibile" : true
+        },
+        {
+          "campi" : {
+            "citta" : "Torino",
+            "datore" : "Copisteria Rapida",
+            "descrizione" : "Assistenza su stampanti, reti e documenti digitali.",
+            "fine" : {
+              "anno" : 2025,
+              "mese" : 12
+            },
+            "inizio" : {
+              "anno" : 2023,
+              "mese" : 6
+            },
+            "ruolo" : "Addetta al supporto tecnico",
+            "tipo" : "partTime"
+          },
+          "id" : "00000000-0000-4000-8000-000400000002",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-000500000000",
+      "ordineCronologico" : true,
+      "tipo" : "formazione",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "citta" : "Torino",
+            "inCorso" : true,
+            "inizio" : {
+              "anno" : 2022,
+              "mese" : 10
+            },
+            "istituto" : "Università di Esempio",
+            "titolo" : "Laurea triennale in Informatica",
+            "voto" : "Media 28/30"
+          },
+          "id" : "00000000-0000-4000-8000-000500000001",
+          "visibile" : true
+        },
+        {
+          "campi" : {
+            "citta" : "Torino",
+            "fine" : {
+              "anno" : 2022,
+              "mese" : 7
+            },
+            "inizio" : {
+              "anno" : 2017,
+              "mese" : 9
+            },
+            "istituto" : "Liceo Scientifico Esempio",
+            "titolo" : "Diploma di liceo scientifico",
+            "voto" : "92/100"
+          },
+          "id" : "00000000-0000-4000-8000-000500000002",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-000600000000",
+      "ordineCronologico" : true,
+      "tipo" : "competenze",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "elementi" : [
+              {
+                "nome" : "TypeScript"
+              },
+              {
+                "livello" : "buono",
+                "nome" : "Python"
+              },
+              {
+                "nome" : "Java"
+              },
+              {
+                "nome" : "SQL"
+              }
+            ],
+            "gruppo" : "Sviluppo"
+          },
+          "id" : "00000000-0000-4000-8000-000600000001",
+          "visibile" : true
+        },
+        {
+          "campi" : {
+            "elementi" : [
+              {
+                "nome" : "Git"
+              },
+              {
+                "nome" : "Linux"
+              },
+              {
+                "livello" : "base",
+                "nome" : "Docker"
+              }
+            ],
+            "gruppo" : "Strumenti"
+          },
+          "id" : "00000000-0000-4000-8000-000600000002",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-000700000000",
+      "ordineCronologico" : false,
+      "tipo" : "lingue",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "lingua" : "Italiano",
+            "livello" : "madrelingua"
+          },
+          "id" : "00000000-0000-4000-8000-000700000001",
+          "visibile" : true
+        },
+        {
+          "campi" : {
+            "anno" : {
+              "anno" : 2021
+            },
+            "certificazione" : "Cambridge FCE",
+            "ente" : "Cambridge",
+            "lingua" : "Inglese",
+            "livello" : "B2"
+          },
+          "id" : "00000000-0000-4000-8000-000700000002",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-000800000000",
+      "ordineCronologico" : true,
+      "tipo" : "certificazioni",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "data" : {
+              "anno" : 2025,
+              "mese" : 4
+            },
+            "ente" : "Scrum Esempio",
+            "nome" : "Certified Scrum Fundamentals"
+          },
+          "id" : "00000000-0000-4000-8000-000800000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-000900000000",
+      "ordineCronologico" : true,
+      "tipo" : "progetti",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "descrizione" : "Applicazione web per il prestito dei libri.",
+            "fine" : {
+              "anno" : 2025,
+              "mese" : 6
+            },
+            "inizio" : {
+              "anno" : 2025,
+              "mese" : 1
+            },
+            "nome" : "Gestionale per biblioteca",
+            "ruolo" : "Autrice"
+          },
+          "id" : "00000000-0000-4000-8000-000900000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-001000000000",
+      "ordineCronologico" : true,
+      "tipo" : "corsi",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "data" : {
+              "anno" : 2024,
+              "mese" : 7
+            },
+            "ente" : "Accademia Esempio",
+            "nome" : "Reti di calcolatori",
+            "ore" : 40
+          },
+          "id" : "00000000-0000-4000-8000-001000000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-001100000000",
+      "ordineCronologico" : true,
+      "tipo" : "volontariato",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "citta" : "Torino",
+            "descrizione" : "Raccolta e distribuzione di generi alimentari.",
+            "ente" : "Banco Alimentare Esempio",
+            "fine" : {
+              "anno" : 2023,
+              "mese" : 5
+            },
+            "inizio" : {
+              "anno" : 2021,
+              "mese" : 9
+            },
+            "ruolo" : "Volontaria"
+          },
+          "id" : "00000000-0000-4000-8000-001100000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-001200000000",
+      "ordineCronologico" : true,
+      "tipo" : "premi",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "data" : {
+              "anno" : 2024,
+              "mese" : 11
+            },
+            "ente" : "Università di Esempio",
+            "nome" : "Borsa di studio per merito"
+          },
+          "id" : "00000000-0000-4000-8000-001200000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-001300000000",
+      "ordineCronologico" : true,
+      "tipo" : "pubblicazioni",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "data" : {
+              "anno" : 2025,
+              "mese" : 9
+            },
+            "sede" : "Rivista Esempio di Informatica",
+            "titolo" : "Test automatici nei piccoli progetti web"
+          },
+          "id" : "00000000-0000-4000-8000-001300000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-001400000000",
+      "ordineCronologico" : false,
+      "tipo" : "interessi",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "nome" : "Arrampicata"
+          },
+          "id" : "00000000-0000-4000-8000-001400000001",
+          "visibile" : true
+        },
+        {
+          "campi" : {
+            "nome" : "Fotografia"
+          },
+          "id" : "00000000-0000-4000-8000-001400000002",
+          "visibile" : true
+        },
+        {
+          "campi" : {
+            "nome" : "Scacchi"
+          },
+          "id" : "00000000-0000-4000-8000-001400000003",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-001500000000",
+      "ordineCronologico" : true,
+      "tipo" : "referenze",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "testo" : "Disponibili su richiesta."
+          },
+          "id" : "00000000-0000-4000-8000-001500000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-001600000000",
+      "ordineCronologico" : true,
+      "tipo" : "personalizzata",
+      "titolo" : "Altre informazioni",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "testo" : "Immediata, anche per brevi trasferte.",
+            "titolo" : "Disponibilità"
+          },
+          "id" : "00000000-0000-4000-8000-001600000001",
+          "visibile" : true
+        }
+      ]
+    },
+    {
+      "id" : "00000000-0000-4000-8000-001700000000",
+      "ordineCronologico" : true,
+      "tipo" : "consenso",
+      "visibile" : true,
+      "voci" : [
+        {
+          "campi" : {
+            "testo" : "Autorizzo il trattamento dei dati personali contenuti nel presente curriculum vitae in base al D.Lgs. 196/2003, integrato con le modifiche introdotte dal D.Lgs. 101/2018, e all'art. 13 del GDPR (Regolamento UE 2016/679)."
+          },
+          "id" : "00000000-0000-4000-8000-001700000001",
+          "visibile" : true
+        }
+      ]
+    }
+  ],
+  "varianti" : [
+
+  ]
+}

@@ -1,0 +1,11 @@
+.tema-moderno .intestazione .nome { font-size: calc(var(--corpo) * 2.8); font-weight: 700; letter-spacing: -.015em; }
+.tema-moderno .intestazione .nome .c { font-weight: 300; }
+.tema-moderno .intestazione .titolo-prof { font-weight: 500; margin-top: 3px; }
+.tema-moderno .titolo-sezione { font-size: calc(var(--corpo) * 1.05); color: var(--accento); }
+.tema-moderno .v-titolo { font-weight: 600; }
+.tema-moderno .colonna-laterale .foto { margin-bottom: var(--gap-sezione); }
+.tema-moderno .colonna-laterale .titolo-sezione { font-size: calc(var(--corpo) * 1); }
+.tema-moderno.disp-una-colonna .griglia { padding-inline: var(--mx); }
+.tema-moderno .colonna-laterale .v-data { white-space: normal; }
+.tema-moderno.foglio { --barra-w: calc(var(--w) * .355); }
+.tema-moderno .colonna-laterale ul.contatti .valore { font-size: .92em; }

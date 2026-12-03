@@ -1,0 +1,25 @@
+{
+  "id": "elegante",
+  "nome": "Elegante",
+  "descrizione": "Serif classico con intestazione centrata e titoli in maiuscoletto: adatto a profili umanistici, legali e amministrativi.",
+  "disposizione": "una-colonna",
+  "gettoni": {
+    "densita": "normale",
+    "formaPunti": "disco",
+    "latoBarra": "sinistra",
+    "fotoDimensione": 100,
+    "icone": "no",
+    "sfondo": "#ffffff",
+    "coppiaCaratteri": "garamond",
+    "corpo": 10.5,
+    "accento": "#7a2e2e",
+    "colore": "#231f1c",
+    "margini": 50,
+    "titoloCaso": "maiuscoletto",
+    "titoloDecorazione": "filetto",
+    "posizioneDate": "destra",
+    "foto": "cerchio",
+    "formatoDate": "Mese aaaa"
+  },
+  "colonne": {}
+}

@@ -1,0 +1,8 @@
+.tema-fascia .intestazione { background: var(--accento); color: #fff; margin: calc(var(--my) * -1) calc(var(--mx) * -1) var(--gap-sezione);
+  padding: calc(var(--my) * .9) var(--mx) calc(var(--my) * .8); gap: calc(var(--corpo) * 1.8); }
+.tema-fascia .intestazione .nome { font-size: calc(var(--corpo) * 3); font-weight: 700; letter-spacing: -.005em; }
+.tema-fascia .intestazione .titolo-prof { color: #fff; opacity: .85; font-size: calc(var(--corpo) * 1.2); margin-top: 4px; }
+.tema-fascia .intestazione .sottotitolo { color: #fff; opacity: .7; }
+.tema-fascia .foto { box-shadow: 0 0 0 2.5px rgba(255, 255, 255, .85); }
+.tema-fascia .titolo-sezione { color: var(--accento); font-family: var(--font-testo); font-weight: 700; font-size: calc(var(--corpo) * 1); letter-spacing: .12em; }
+.tema-fascia .v-titolo { font-family: var(--font-testo); font-weight: 700; }

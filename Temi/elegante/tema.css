@@ -1,0 +1,10 @@
+.tema-elegante .intestazione { flex-direction: column; text-align: center; gap: calc(var(--corpo) * .8); margin-bottom: calc(var(--gap-sezione) * .9); }
+.tema-elegante .intestazione .nome { font-size: calc(var(--corpo) * 2.8); font-weight: 500; letter-spacing: .04em; }
+.tema-elegante .intestazione .titolo-prof { font-style: italic; color: var(--accento); font-size: calc(var(--corpo) * 1.15); }
+.tema-elegante .intestazione .sottotitolo { font-style: italic; }
+.tema-elegante .sezione-contatti .titolo-sezione { display: none; }
+.tema-elegante .contatti-riga ul.contatti { justify-content: center; column-gap: calc(var(--corpo) * 1.6); }
+.tema-elegante .sezione-contatti { padding-bottom: calc(var(--gap-sezione) * .5); border-bottom: .75px solid var(--accento); }
+.tema-elegante .titolo-sezione { color: var(--accento); text-align: center; font-weight: 600; border-bottom: none !important; }
+.tema-elegante .v-titolo { font-weight: 600; font-size: 1.04em; }
+.tema-elegante .v-sotto { font-style: italic; }

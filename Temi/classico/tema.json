@@ -1,0 +1,23 @@
+{
+  "id": "classico",
+  "nome": "Classico",
+  "descrizione": "Una colonna, serif sobria: la più sicura per gli ATS.",
+  "disposizione": "una-colonna",
+  "gettoni": {
+    "coppiaCaratteri": "serif-inter",
+    "corpo": 9.5,
+    "accento": "#1f3a5f",
+    "colore": "#1c1c1e",
+    "sfondo": "#ffffff",
+    "densita": "normale",
+    "margini": 44,
+    "titoloCaso": "maiuscoletto",
+    "titoloDecorazione": "filetto",
+    "posizioneDate": "destra",
+    "formaPunti": "disco",
+    "foto": "quadrato",
+    "formatoDate": "mm/aaaa",
+    "latoBarra": "sinistra"
+  },
+  "colonne": {}
+}

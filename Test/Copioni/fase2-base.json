@@ -1,0 +1,8 @@
+{
+  "larghezza": 1440, "altezza": 900,
+  "passi": [
+    { "foto": "01-iniziale" },
+    { "seleziona": "esperienze.0", "foto": "02-voce-selezionata" },
+    { "clicca": "formazione.1", "foto": "03-clic-sulla-pagina" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 0,
+  "id": "00000000-0000-4000-8000-0000000000aa",
+  "sezioni": [
+    {
+      "id": "00000000-0000-4000-8000-00aa00000000",
+      "tipo": "profilo",
+      "visibile": true,
+      "ordineCronologico": true,
+      "voci": [
+        { "id": "00000000-0000-4000-8000-00aa00000001", "visibile": true, "campi": { "testo": "Profilo di prova scritto con lo schema 0." } }
+      ]
+    }
+  ]
+}

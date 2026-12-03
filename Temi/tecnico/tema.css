@@ -1,0 +1,8 @@
+.tema-tecnico .intestazione { align-items: baseline; gap: calc(var(--corpo) * 1); }
+.tema-tecnico .intestazione .nome { font-size: calc(var(--corpo) * 2.3); font-weight: 700; letter-spacing: -.01em; }
+.tema-tecnico .intestazione .nome .c { font-weight: 400; }
+.tema-tecnico .intestazione .titolo-prof { font-weight: 500; }
+.tema-tecnico .titolo-sezione { font-size: calc(var(--corpo) * .95); color: var(--accento); letter-spacing: .08em; }
+.tema-tecnico .v-titolo { font-weight: 600; }
+.tema-tecnico ul.contatti .icona { display: none; }
+.tema-tecnico .voce-competenze .v-titolo { color: var(--accento); }

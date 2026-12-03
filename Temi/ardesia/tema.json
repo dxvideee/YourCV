@@ -1,0 +1,25 @@
+{
+  "id": "ardesia",
+  "nome": "Ardesia",
+  "descrizione": "Barra laterale scura per contatti e competenze, contenuto principale chiaro e leggibile.",
+  "disposizione": "barra-laterale",
+  "gettoni": {
+    "densita": "normale",
+    "formaPunti": "quadrato",
+    "latoBarra": "sinistra",
+    "fotoDimensione": 100,
+    "icone": "si",
+    "sfondo": "#ffffff",
+    "coppiaCaratteri": "dmsans",
+    "corpo": 9.5,
+    "accento": "#2b3440",
+    "colore": "#1d232b",
+    "margini": 34,
+    "titoloCaso": "maiuscolo",
+    "titoloDecorazione": "senza",
+    "posizioneDate": "destra",
+    "foto": "cerchio",
+    "formatoDate": "mm/aaaa"
+  },
+  "colonne": {}
+}

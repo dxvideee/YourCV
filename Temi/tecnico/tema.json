@@ -1,0 +1,23 @@
+{
+  "id": "tecnico",
+  "nome": "Tecnico",
+  "descrizione": "Compatto, adatto a profili informatici: competenze e progetti in evidenza, molto contenuto per pagina.",
+  "disposizione": "compatta",
+  "gettoni": {
+    "coppiaCaratteri": "inter",
+    "corpo": 9,
+    "accento": "#1d4ed8",
+    "colore": "#16181d",
+    "sfondo": "#ffffff",
+    "densita": "compatta",
+    "margini": 32,
+    "titoloCaso": "maiuscolo",
+    "titoloDecorazione": "filetto",
+    "posizioneDate": "destra",
+    "formaPunti": "quadrato",
+    "foto": "no",
+    "formatoDate": "mm/aaaa",
+    "latoBarra": "sinistra"
+  },
+  "colonne": {}
+}
